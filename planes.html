@@ -1,0 +1,266 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Planes mensuales — Égida Jurídica</title>
+    <meta name="description" content="Protección jurídica permanente para tu empresa, con un precio fijo al mes y un nivel para cada etapa de crecimiento." />
+    <meta name="theme-color" content="#f4f0ea" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- Encabezado con menú en píldoras -->
+    <header class="header con-fondo" id="header">
+      <a href="index.html" class="header__logo" aria-label="Égida Jurídica — Inicio">
+        <img src="img/logo-egida.png" alt="Égida Jurídica — Firma Legal" />
+      </a>
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="planes.html" class="activo" aria-current="page">Planes</a>
+        <a href="diagnostico-360.html">Diagnóstico 360°</a>
+        <a href="proyectos.html">Proyectos</a>
+        <a href="comunidad.html">Comunidad</a>
+      </nav>
+      <a href="contacto.html" class="pildora pildora--cobre header__cta">
+        Contáctanos
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9" /></svg>
+      </a>
+      <button class="hamburguesa" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <nav class="menu-movil" id="menu-movil" aria-label="Menú móvil">
+      <a href="index.html">Inicio</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="planes.html" class="activo" aria-current="page">Planes</a>
+      <a href="diagnostico-360.html">Diagnóstico 360°</a>
+      <a href="proyectos.html">Proyectos</a>
+      <a href="comunidad.html">Comunidad</a>
+      <a href="contacto.html" class="pildora pildora--cobre">Agenda tu consulta</a>
+    </nav>
+
+    <main>
+      <section class="seccion soluciones pagina-arriba" id="contenido">
+        <div class="contenedor">
+          <nav class="migas" aria-label="Estás aquí"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><b>Planes</b></nav>
+          <div class="cabecera cabecera--fila">
+            <div>
+              <span class="etiqueta" data-revelar>Planes para empresas</span>
+              <h1 class="titulo" data-revelar style="--retraso: 0.1s">Planes <span class="resaltado">mensuales</span></h1>
+            </div>
+            <p class="parrafo" data-revelar style="--retraso: 0.2s">Protección jurídica permanente para tu empresa, con un precio fijo al mes y un nivel para cada etapa de crecimiento.</p>
+          </div>
+
+          <!-- ─── 01 · Planes mensuales (Kit comercial Égida MYPE 50) ─── -->
+          <div class="sol-panel" id="planes">
+            <div class="sol-panel__intro">
+              <div>
+                <span class="sol-panel__eyebrow">Kit comercial Égida MYPE 50</span>
+                <h3>Seis niveles de protección, <span class="resaltado">un mismo propósito</span></h3>
+              </div>
+              <p>Que tu empresa crezca con seguridad. Elige el nivel de protección que tu empresa necesita en cada etapa de su crecimiento. Precios mensuales, más IGV.</p>
+            </div>
+
+            <!-- ═══ Selector de planes: etapa de la empresa → escalera de 6 niveles → un solo panel con el detalle.
+     Datos en #pl-datos (los usa js/planes.js). ═══ -->
+            <div class="pl" data-pl>
+              <div class="pl__etapas">
+                <p class="pl__pregunta">¿En qué etapa está tu empresa?</p>
+                <div class="pl__chips" role="group" aria-label="Etapa de tu empresa">
+                  <button type="button" data-pl-ir="0">Me estoy formalizando</button>
+                  <button type="button" data-pl-ir="1">Ya opero con trabajadores</button>
+                  <button type="button" data-pl-ir="2">Estoy creciendo rápido</button>
+                  <button type="button" data-pl-ir="3">Tengo procesos y áreas</button>
+                  <button type="button" data-pl-ir="4">Necesito dirección legal</button>
+                  <button type="button" data-pl-ir="5">Mi empresa es compleja</button>
+                </div>
+              </div>
+
+              <div class="pl__escalera" role="tablist" aria-label="Planes mensuales">
+                <button type="button" role="tab" class="pl__escalon" id="pl-t0" aria-controls="pl-panel" aria-selected="false" tabindex="-1" data-pl-ir="0" style="--n: 0">
+                  <span class="pl__precio-mini">S/ 597</span>
+                  <span class="pl__barra" aria-hidden="true"></span>
+                  <span class="pl__nombre"><small>01</small>Start</span>
+                </button>
+                <button type="button" role="tab" class="pl__escalon" id="pl-t1" aria-controls="pl-panel" aria-selected="false" tabindex="-1" data-pl-ir="1" style="--n: 1">
+                  <span class="pl__precio-mini">S/ 797</span>
+                  <span class="pl__barra" aria-hidden="true"></span>
+                  <span class="pl__nombre"><small>02</small>Protege</span>
+                </button>
+                <button type="button" role="tab" class="pl__escalon" id="pl-t2" aria-controls="pl-panel" aria-selected="false" tabindex="-1" data-pl-ir="2" style="--n: 2">
+                  <span class="pl__sello">Más elegido</span><span class="pl__precio-mini">S/ 1,197</span>
+                  <span class="pl__barra" aria-hidden="true"></span>
+                  <span class="pl__nombre"><small>03</small>Crece</span>
+                </button>
+                <button type="button" role="tab" class="pl__escalon" id="pl-t3" aria-controls="pl-panel" aria-selected="false" tabindex="-1" data-pl-ir="3" style="--n: 3">
+                  <span class="pl__precio-mini">S/ 1,497</span>
+                  <span class="pl__barra" aria-hidden="true"></span>
+                  <span class="pl__nombre"><small>04</small>Empresa</span>
+                </button>
+                <button type="button" role="tab" class="pl__escalon" id="pl-t4" aria-controls="pl-panel" aria-selected="false" tabindex="-1" data-pl-ir="4" style="--n: 4">
+                  <span class="pl__precio-mini">S/ 1,997</span>
+                  <span class="pl__barra" aria-hidden="true"></span>
+                  <span class="pl__nombre"><small>05</small>Dirección</span>
+                </button>
+                <button type="button" role="tab" class="pl__escalon" id="pl-t5" aria-controls="pl-panel" aria-selected="false" tabindex="-1" data-pl-ir="5" style="--n: 5">
+                  <span class="pl__precio-mini">S/ 2,997</span>
+                  <span class="pl__barra" aria-hidden="true"></span>
+                  <span class="pl__nombre"><small>06</small>Corporate MYPE</span>
+                </button>
+              </div>
+
+              <div class="pl__panel" id="pl-panel" role="tabpanel" aria-live="polite" data-pl-panel></div>
+            </div>
+            <script type="application/json" id="pl-datos">[{"num":"01","nombre":"Égida Start","corto":"Start","lema":"Tu primera línea de protección jurídica.","precio":"S/ 597","valor":597,"para":"Microempresas y negocios en etapa de formalización o consolidación.","claves":["Hasta 5 consultas mensuales","Atención por WhatsApp y correo","Respuesta en hasta 48 horas","5% de descuento en servicios adicionales"],"problema":"Muchas MYPE toman decisiones comerciales sin respaldo jurídico y reaccionan recién cuando aparece un problema. Égida Start da una primera línea de orientación y prevención para operar con mayor seguridad.","incluyeT":"¿Qué incluye?","incluye":["Hasta 5 consultas jurídicas mensuales","Atención por WhatsApp y correo","Tiempo objetivo de respuesta: hasta 48 horas","Revisión de hasta 2 documentos estándar al mes","Orientación laboral básica","Orientación societaria y contractual básica","Revisión de contratos simples","Modelos y formatos estándar","Alerta legal mensual","Reunión virtual trimestral","Cápsula empresarial mensual","5% de descuento en servicios adicionales"],"cierreT":"Ideal para","cierre":"El microempresario que necesita respaldo jurídico recurrente, pero todavía no requiere una estructura jurídica empresarial avanzada.","cita":"Empieza a proteger jurídicamente tu empresa antes de que aparezca el problema.","href":"contacto.html?interes=el%20plan%20%C3%89gida%20Start%20(S%2F%20597%20%2B%20IGV%20al%20mes)","etapa":"Me estoy formalizando","consultas":5,"estandar":0,"especial":0,"descuento":5,"matriz":"—","dashboard":"—","reunion":"Trimestral","presencial":false},{"num":"02","nombre":"Égida Protege","corto":"Protege","lema":"Prevenimos los problemas antes de que se conviertan en contingencias.","precio":"S/ 797","valor":797,"para":"Microempresas consolidadas.","claves":["Hasta 10 consultas mensuales","Matriz básica de riesgos jurídicos","Reunión virtual mensual","10% de descuento en servicios especializados"],"problema":"La empresa ya tiene operaciones, trabajadores y contratos, pero comienza a acumular riesgos que no siempre son visibles.","incluyeT":"Todo lo de Start, más:","incluye":["Hasta 10 consultas mensuales","Revisión de hasta 4 documentos mensuales","Hasta 2 contratos estándar mensuales","1 revisión contractual especializada mensual","Matriz básica de riesgos jurídicos","Checklist mensual de cumplimiento","Reunión virtual mensual","Informe ejecutivo trimestral","Capacitación trimestral","10% de descuento en servicios especializados"],"cierreT":"Resultado","cierre":"El empresario deja de actuar solo de manera reactiva y empieza a tener un sistema básico de prevención jurídica.","cita":"No esperemos a que el problema aparezca. Identifiquemos dónde puede ocurrir y actuemos antes.","href":"contacto.html?interes=el%20plan%20%C3%89gida%20Protege%20(S%2F%20797%20%2B%20IGV%20al%20mes)","etapa":"Ya opero con trabajadores","consultas":10,"estandar":2,"especial":1,"descuento":10,"matriz":"Básica","dashboard":"—","reunion":"Mensual","presencial":false},{"num":"03","nombre":"Égida Crece","corto":"Crece","lema":"Ordenamos jurídicamente tu empresa para que pueda crecer.","precio":"S/ 1,197","valor":1197,"para":"Pequeñas empresas en expansión.","claves":["Hasta 15 consultas mensuales","Identificación de procesos críticos","Informe ejecutivo mensual","15% de descuento en proyectos especializados"],"problema":"La empresa está creciendo, pero sus contratos, procesos, responsabilidades y controles no necesariamente crecen al mismo ritmo.","incluyeT":"Todo lo de Protege, más:","incluye":["Hasta 15 consultas mensuales","Revisión de hasta 6 documentos","Hasta 3 contratos estándar","1 contrato especializado mensual","Matriz de riesgos jurídico-empresariales","Identificación de procesos críticos","Indicadores legales básicos","Reunión mensual de gestión","Informe ejecutivo mensual","Plan trimestral de mejora","15% de descuento en proyectos especializados"],"cierreT":"Ideal para","cierre":"Empresas que están aumentando ventas, personal, clientes, proveedores, contratos o complejidad operativa.","cita":"Crecer sin ordenar la empresa es aumentar el tamaño del riesgo.","href":"contacto.html?interes=el%20plan%20%C3%89gida%20Crece%20(S%2F%201%2C197%20%2B%20IGV%20al%20mes)","etapa":"Estoy creciendo rápido","consultas":15,"estandar":3,"especial":1,"descuento":15,"matriz":"Básica","dashboard":"Básico","reunion":"Mensual","presencial":false},{"num":"04","nombre":"Égida Empresa","corto":"Empresa","lema":"Convertimos la protección jurídica en un sistema de gestión.","precio":"S/ 1,497","valor":1497,"para":"Pequeñas empresas con estructura y operaciones permanentes.","claves":["Hasta 20 consultas mensuales","Matriz integral de riesgos y mapa de procesos","Dashboard básico de indicadores","20% de descuento en proyectos especializados"],"problema":"La empresa ya tiene tamaño suficiente para necesitar algo más que asesoría jurídica: necesita orden, controles, responsabilidades e indicadores.","incluyeT":"Todo lo de Crece, más:","incluye":["Hasta 20 consultas mensuales","Revisión de hasta 8 documentos","Hasta 4 contratos estándar","Matriz integral de riesgos jurídico-empresariales","Mapa de procesos críticos","Hasta 2 procedimientos o documentos de gestión por trimestre","Dashboard básico de indicadores","Comité mensual de gestión","Informe ejecutivo mensual","Plan trimestral de acción","Capacitación mensual","20% de descuento en proyectos especializados"],"cierreT":"Resultado","cierre":"El derecho deja de ser solo una función de soporte y pasa a formar parte del sistema de gestión empresarial.","cita":"Una empresa ordenada decide mejor, controla mejor y crece con mayor seguridad.","href":"contacto.html?interes=el%20plan%20%C3%89gida%20Empresa%20(S%2F%201%2C497%20%2B%20IGV%20al%20mes)","etapa":"Tengo procesos y áreas","consultas":20,"estandar":4,"especial":2,"descuento":20,"matriz":"Integral","dashboard":"Básico","reunion":"Mensual","presencial":false},{"num":"05","nombre":"Égida Dirección","corto":"Dirección","lema":"Dirección jurídica externa.","precio":"S/ 1,997","valor":1997,"para":"Empresas en crecimiento que requieren acompañamiento estratégico.","claves":["Hasta 25 consultas mensuales","Acompañamiento al gerente","Reunión presencial mensual en Huancayo","25% de descuento en servicios adicionales"],"problema":"La empresa necesita dirección jurídica permanente, pero no quiere asumir el costo de un departamento legal interno.","incluyeT":"Todo lo de Empresa, más:","incluye":["Acompañamiento al gerente","Asuntos societarios, laborales y contractuales","Contingencias y negociación","Matriz y seguimiento de riesgos críticos","Comité legal mensual","Reunión ejecutiva e informe mensual","Una reunión presencial mensual en Huancayo","Coordinación con el contador y otros asesores del cliente cuando corresponda"],"cierreT":"Resultado","cierre":"La empresa cuenta con una dirección jurídica externa que anticipa riesgos, ordena procesos y asegura la continuidad del negocio.","cita":"Tenga dirección jurídica sin asumir el costo de contratar un departamento legal interno.","href":"contacto.html?interes=el%20plan%20%C3%89gida%20Direcci%C3%B3n%20(S%2F%201%2C997%20%2B%20IGV%20al%20mes)","etapa":"Necesito dirección legal","consultas":25,"estandar":5,"especial":3,"descuento":25,"matriz":"Integral","dashboard":"Avanzado","reunion":"Mensual","presencial":true},{"num":"06","nombre":"Égida Corporate MYPE","corto":"Corporate MYPE","lema":"El nivel más alto de protección para la empresa compleja.","precio":"S/ 2,997","valor":2997,"para":"Empresas complejas.","claves":["Hasta 30 consultas mensuales","Matriz integral, mapa de procesos y dashboard avanzado","Reunión presencial mensual en Huancayo","30% de descuento en servicios adicionales"],"problema":null,"incluyeT":"¿Qué incluye?","incluye":["Hasta 30 consultas jurídicas mensuales","Atención por WhatsApp y correo","6 contratos estándar y 4 especializados al mes","Asesoría laboral, societaria y revisión contractual","Matriz integral de riesgos y mapa de procesos críticos","Dashboard avanzado de indicadores","Reunión de gestión, informe ejecutivo y capacitación mensuales","Reunión presencial mensual en Huancayo","30% de descuento en servicios adicionales"],"cierreT":null,"cierre":null,"cita":null,"href":"contacto.html?interes=el%20plan%20%C3%89gida%20Corporate%20MYPE%20(S%2F%202%2C997%20%2B%20IGV%20al%20mes)","etapa":"Mi empresa es compleja","consultas":30,"estandar":6,"especial":4,"descuento":30,"matriz":"Integral","dashboard":"Avanzado","reunion":"Mensual","presencial":true}]</script>
+
+            <p class="planes__nota"><b>Ningún plan mensual incluye</b> litigios, audiencias, SUNAFIL, negociaciones complejas, procedimientos administrativos complejos ni proyectos de transformación: se cotizan aparte, con el descuento de tu plan.</p>
+
+            <details class="comparativo">
+              <summary>Ver el comparativo completo de planes <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m6 9 6 6 6-6" /></svg></summary>
+              <div class="comparativo__scroll">
+                <table>
+                  <thead>
+                    <tr><th scope="col">Beneficio</th><th scope="col">Start</th><th scope="col">Protege</th><th scope="col">Crece</th><th scope="col">Empresa</th><th scope="col">Dirección</th><th scope="col">Corporate MYPE</th></tr>
+                  </thead>
+                  <tbody>
+                    <tr><th scope="row">Precio mensual (+ IGV)</th><td>S/ 597</td><td>S/ 797</td><td>S/ 1,197</td><td>S/ 1,497</td><td>S/ 1,997</td><td>S/ 2,997</td></tr>
+                    <tr><th scope="row">Consultas jurídicas mensuales</th><td>5</td><td>10</td><td>15</td><td>20</td><td>25</td><td>30</td></tr>
+                    <tr><th scope="row">WhatsApp y correo empresarial</th><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+                    <tr><th scope="row">Contratos estándar (mes)</th><td>—</td><td>2</td><td>3</td><td>4</td><td>5</td><td>6</td></tr>
+                    <tr><th scope="row">Contratos especializados (mes)</th><td>—</td><td>1</td><td>1</td><td>2</td><td>3</td><td>4</td></tr>
+                    <tr><th scope="row">Asesoría laboral</th><td>—</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+                    <tr><th scope="row">Asesoría societaria</th><td>—</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+                    <tr><th scope="row">Revisión contractual</th><td>—</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td><td>✓</td></tr>
+                    <tr><th scope="row">Matriz de riesgos</th><td>—</td><td>Básica</td><td>Básica</td><td>Integral</td><td>Integral</td><td>Integral</td></tr>
+                    <tr><th scope="row">Procesos críticos</th><td>—</td><td>—</td><td>Identificación</td><td>Mapa</td><td>Mapa</td><td>Mapa</td></tr>
+                    <tr><th scope="row">Indicadores / dashboard</th><td>—</td><td>—</td><td>Básico</td><td>Básico</td><td>Avanzado</td><td>Avanzado</td></tr>
+                    <tr><th scope="row">Reunión de gestión</th><td>Trimestral</td><td>Mensual</td><td>Mensual</td><td>Mensual</td><td>Mensual</td><td>Mensual</td></tr>
+                    <tr><th scope="row">Informe ejecutivo</th><td>—</td><td>Trimestral</td><td>Mensual</td><td>Mensual</td><td>Mensual</td><td>Mensual</td></tr>
+                    <tr><th scope="row">Capacitación</th><td>—</td><td>Trimestral</td><td>Trimestral</td><td>Mensual</td><td>Mensual</td><td>Mensual</td></tr>
+                    <tr><th scope="row">Reunión presencial en Huancayo</th><td>—</td><td>—</td><td>—</td><td>—</td><td>Mensual</td><td>Mensual</td></tr>
+                    <tr><th scope="row">Descuento en servicios adicionales</th><td>5%</td><td>10%</td><td>15%</td><td>20%</td><td>25%</td><td>30%</td></tr>
+                  </tbody>
+                </table>
+              </div>
+            </details>
+
+            <!-- Plan Corporate: para medianas y grandes empresas, con cotización -->
+            <div class="corporate">
+              <div class="corporate__texto">
+                <span class="etiqueta etiqueta--clara">Plan Corporate</span>
+                <h4>Protección legal integral para empresas en crecimiento</h4>
+                <p>Acompañamiento legal estratégico, continuo y personalizado para prevenir riesgos, optimizar operaciones y potenciar el desarrollo de tu empresa. Un plan, todas las áreas: legal, laboral, tributario, corporativo, comercial y regulatorio.</p>
+                <p class="corporate__para"><b>Ideal para:</b> empresas medianas y grandes, grupos empresariales, empresas en expansión y sectores estratégicos y regulados.</p>
+                <a href="contacto.html?interes=el%20Plan%20Corporate%20(cotizaci%C3%B3n%20personalizada)" class="pildora pildora--cobre" data-interes="el Plan Corporate (cotización personalizada)">Solicita una cotización personalizada <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9" /></svg></a>
+              </div>
+              <ul class="corporate__lista">
+                <li><b>Asesoría legal estratégica</b><span>Consultoría permanente para la toma de decisiones.</span></li>
+                <li><b>Gestión de contratos</b><span>Elaboración, revisión y negociación.</span></li>
+                <li><b>Cumplimiento normativo</b><span>TRINORMA, compliance y gestión de riesgos.</span></li>
+                <li><b>Gestión laboral</b><span>Relaciones laborales, prevención y solución de controversias.</span></li>
+                <li><b>Estructuración empresarial</b><span>Gobierno corporativo, procesos y optimización organizacional.</span></li>
+                <li><b>Patrocinio y defensa legal</b><span>Litigios, arbitraje y representación administrativa y judicial.</span></li>
+              </ul>
+            </div>
+          </div>
+
+          <div class="sol-siguiente">
+            <a href="contacto.html" class="sol-siguiente__todas">¿Dudas? Agenda tu consulta</a>
+            <a href="diagnostico-360.html" class="sol-siguiente__ir"><small>Siguiente</small><b>Diagnóstico 360°</b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9" /></svg></a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pie2">
+      <div class="pie2__fondo" aria-hidden="true"><img src="img/stock/servicio-otros.webp" alt="" loading="lazy" /></div>
+
+      <!-- Llamado final antes del pie -->
+      <div class="contenedor pie2__cta">
+        <div>
+          <span class="pie2__eyebrow">¿Tienes un caso?</span>
+          <p class="pie2__frase">Hablemos hoy y recibe una <em>orientación clara</em>.</p>
+        </div>
+        <div class="pie2__cta-botones">
+          <a href="contacto.html" class="pildora pildora--cobre pildora--grande">Agenda tu consulta <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9" /></svg></a>
+          <a href="https://wa.me/51964943865" class="pie2__wa" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="contenedor pie2__cuerpo">
+        <a href="index.html" class="pie2__logo" aria-label="Égida Jurídica — Inicio"><img src="img/logo-egida.png" alt="Égida Jurídica — Firma Legal" loading="lazy" /></a>
+
+        <nav class="pie2__nav" aria-label="Pie de página">
+          <a href="index.html">Inicio</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="servicios.html">Servicios</a>
+          <a href="planes.html">Planes</a>
+          <a href="diagnostico-360.html">Diagnóstico 360°</a>
+          <a href="proyectos.html">Proyectos</a>
+          <a href="comunidad.html">Comunidad</a>
+          <a href="contacto.html">Contáctanos</a>
+        </nav>
+
+        <div class="pie2__linea"></div>
+
+        <div class="pie2__social">
+          <a href="index.html#resenas" class="pie2__script">Reseñas</a>
+          <div class="pie2__redes">
+            <a href="https://www.facebook.com/profile.php?id=61577522193729" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8.1v3h2.5V21h2.9Z" /></svg></a>
+            <a href="https://www.instagram.com/egidajuridica" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5" /><circle cx="12" cy="12" r="4" /><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none" /></svg></a>
+            <a href="https://www.linkedin.com/company/egidajuridica" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.9 8.9H3.8V20h3.1V8.9ZM5.4 4a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6ZM20.2 13.7c0-3-1.6-5-4.3-5-1.5 0-2.5.8-2.9 1.6V8.9H10V20h3.1v-5.6c0-1.5.6-2.6 2-2.6 1.3 0 2 .9 2 2.6V20h3.1v-6.3Z" /></svg></a>
+            <a href="https://www.tiktok.com/@egida_juridica" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 3h-3.1v12.2a2.7 2.7 0 1 1-2.7-2.7c.3 0 .6 0 .8.1V9.4a5.9 5.9 0 1 0 5 5.8V9a7.4 7.4 0 0 0 4.1 1.3V7.2A4.2 4.2 0 0 1 16.6 3Z" /></svg></a>
+          </div>
+          <a href="contacto.html" class="pie2__script">Conecta</a>
+        </div>
+
+        <div class="pie2__linea"></div>
+
+        <div class="pie2__base">
+          <ul class="pie2__datos">
+            <li><small>Número de celular</small><a href="tel:+51955000125">+51 955 000 125</a></li>
+            <li><small>Correo electrónico</small><a href="mailto:mesadepartes.ej@gmail.com">mesadepartes.ej@gmail.com</a></li>
+            <li><small>Oficina</small><a href="contacto.html#ubicacion">Jirón Tacna 234, Torre Galena, piso 10 · Ver mapa</a></li>
+          </ul>
+          <div class="pie2__legal">
+            <a href="#">Términos y condiciones</a>
+            <a href="#">Política de privacidad</a>
+            <span>© <span id="anio">2026</span> Égida Jurídica — Firma Legal</span>
+          </div>
+        </div>
+
+        <p class="pie__creditos">Fotos de apoyo vía Wikimedia Commons:
+          <a href="https://commons.wikimedia.org/wiki/File:Close-up_of_Lady_Justice_statue_holding_scales,_symbolizing_justice_and_fairness.jpg">DP Singh Bhullar</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>),
+          <a href="https://commons.wikimedia.org/wiki/File:Chess_pieces_close_up.jpg">Aaaatu</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>),
+          <a href="https://commons.wikimedia.org/wiki/File:Business_man_and_woman_handshake_in_work_office.jpg">perzon seo</a> (<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>),
+          <a href="https://commons.wikimedia.org/wiki/File:Legal_Contract_%26_Signature_-_Warm_Tones.jpg">Blogtrepreneur</a> (<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>),
+          <a href="https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg">Joe Gratz</a> (CC0),
+          <a href="https://commons.wikimedia.org/wiki/File:Business_agreement_handshake_at_coffee_shop.jpg">rawpixel.com</a> (CC0),
+          <a href="https://commons.wikimedia.org/wiki/File:Construction_Worker_-_Flickr_-_Saad.Akhtar.jpg">Saad Akhtar</a> (<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>),
+          <a href="https://commons.wikimedia.org/wiki/File:Exterior_10_(7883044060).jpg">Chicago Architecture Today</a> (<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>),
+          <a href="https://commons.wikimedia.org/wiki/File:Litecon_AAC_House_Exterior.jpg">Amon-Litecon</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>),
+          <a href="https://commons.wikimedia.org/wiki/File:Law_Book_shelf_at_the_Ghalib_Chamber_Library.jpg">Ndawoje</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>).
+          Imágenes con color ajustado.</p>
+      </div>
+
+      <a href="#" class="pie2__arriba" aria-label="Volver arriba"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 15 6-6 6 6" /></svg></a>
+    </footer>
+
+    <a href="https://wa.me/51964943865" class="whatsapp" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.75-.72 2-1.41.25-.69.25-1.28.17-1.41-.07-.12-.27-.2-.57-.35ZM12.04 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.43 9.43 0 1 1 7.99 4.42Zm8.02-17.46A11.3 11.3 0 0 0 12.04.72 11.34 11.34 0 0 0 2.22 17.73L.6 23.6l6-1.57a11.3 11.3 0 0 0 5.43 1.38h.01a11.34 11.34 0 0 0 8.02-19.37Z" /></svg>
+    </a>
+
+    <script src="js/main.js" defer></script>
+    <script src="js/planes.js" defer></script>
+  </body>
+</html>

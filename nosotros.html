@@ -1,0 +1,380 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Nosotros — Égida Jurídica</title>
+    <meta name="description" content="Conoce Égida Jurídica: nuestra esencia, misión, visión, pilares, fundador y el equipo que defiende tus intereses." />
+    <meta name="theme-color" content="#f4f0ea" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Oswald:wght@300;400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+  </head>
+  <body>
+    <!-- Encabezado con menú en píldoras -->
+    <header class="header con-fondo" id="header">
+      <a href="index.html" class="header__logo" aria-label="Égida Jurídica — Inicio">
+        <img src="img/logo-egida.png" alt="Égida Jurídica — Firma Legal" />
+      </a>
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html" class="activo" aria-current="page">Nosotros</a>
+        <a href="servicios.html">Servicios</a>
+        <a href="planes.html">Planes</a>
+        <a href="diagnostico-360.html">Diagnóstico 360°</a>
+        <a href="proyectos.html">Proyectos</a>
+        <a href="comunidad.html">Comunidad</a>
+      </nav>
+      <a href="contacto.html" class="pildora pildora--cobre header__cta">
+        Contáctanos
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9" /></svg>
+      </a>
+      <button class="hamburguesa" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <nav class="menu-movil" id="menu-movil" aria-label="Menú móvil">
+      <a href="index.html">Inicio</a>
+      <a href="nosotros.html" class="activo" aria-current="page">Nosotros</a>
+      <a href="servicios.html">Servicios</a>
+      <a href="planes.html">Planes</a>
+      <a href="diagnostico-360.html">Diagnóstico 360°</a>
+      <a href="proyectos.html">Proyectos</a>
+      <a href="comunidad.html">Comunidad</a>
+      <a href="contacto.html" class="pildora pildora--cobre">Agenda tu consulta</a>
+    </nav>
+
+    <main>
+      <!-- ═══ Origen del nombre: ficha de diccionario + imagen en arco con la palabra griega ═══ -->
+      <section class="seccion origen pagina-arriba" id="nosotros">
+        <div class="contenedor"><nav class="migas" aria-label="Estás aquí"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><b>Nosotros</b></nav></div>
+        <div class="contenedor origen__grilla">
+          <div class="origen__texto">
+            <div data-revelar>
+              <span class="etiqueta">Nuestra historia</span>
+              <h1 class="titulo">¿Por qué <span class="resaltado">Égida Jurídica?</span></h1>
+            </div>
+
+            <p class="parrafo" data-revelar style="--retraso: 0.15s">
+              Para nosotros representa mucho más que proteger frente a un problema legal: es el respaldo, la estrategia
+              y el conocimiento que permiten a nuestros clientes avanzar con mayor seguridad.
+            </p>
+
+            <ol class="origen__ideas" data-revelar style="--retraso: 0.2s">
+              <li><span class="origen__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6l-8-3Z"/><path d="M12 8v4l2.5 1.5"/></svg></span><div><h3>Anticipar riesgos</h3><p>El Derecho no debe limitarse a resolver conflictos cuando ya ocurrieron.</p></div></li>
+              <li><span class="origen__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M5 21V10l7-5 7 5v11"/><path d="M9 21v-6h6v6"/></svg></span><div><h3>Proteger el patrimonio</h3><p>Cuidamos lo que a nuestros clientes les ha costado construir.</p></div></li>
+              <li><span class="origen__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><div><h3>Acompañar y generar oportunidades</h3><p>Estamos en cada decisión para que el negocio avance con seguridad.</p></div></li>
+            </ol>
+          </div>
+
+          <!-- imagen en arco de templo con la palabra griega -->
+          <figure class="origen__arco" data-revelar style="--retraso: 0.15s">
+            <img src="video/cuadros/paso-1/001.webp" alt="Estatua de la Justicia en una biblioteca jurídica" loading="lazy" decoding="async" />
+            <figcaption>
+              <span class="origen__griego" lang="grc">αἰγίς</span>
+              <span class="origen__leyenda">El escudo que protege</span>
+            </figcaption>
+          </figure>
+        </div>
+      </section>
+
+      <!-- ═══ Esencia: misión y visión en un panel con pestañas que rota solo ═══ -->
+      <section class="seccion">
+        <div class="contenedor esencia2">
+          <div class="esencia2__intro" data-revelar>
+            <span class="etiqueta">Nuestra esencia</span>
+            <h2 class="titulo">Por eso elegimos <span class="resaltado">este nombre</span></h2>
+            <p class="parrafo">
+              Creemos que el Derecho no debe limitarse a resolver conflictos cuando ya ocurrieron, sino que debe
+              anticipar riesgos, proteger el patrimonio, acompañar las decisiones y generar oportunidades.
+            </p>
+            <div class="pestanas" role="tablist" aria-label="Misión y visión" data-pestanas>
+              <button type="button" role="tab" aria-selected="true" aria-controls="panel-mision" id="tab-mision"><b>01</b> Misión<i></i></button>
+              <button type="button" role="tab" aria-selected="false" aria-controls="panel-vision" id="tab-vision"><b>02</b> Visión<i></i></button>
+            </div>
+          </div>
+          <div class="esencia2__panel" data-revelar style="--retraso: 0.1s">
+            <article class="vista activa" id="panel-mision" role="tabpanel" aria-labelledby="tab-mision">
+              <img src="img/stock/mision-reunion.webp" alt="Un abogado estrecha la mano de una clienta en una reunión" loading="lazy" decoding="async" />
+              <div class="vista__texto">
+                <span class="vista__num">01</span>
+                <h3>Misión</h3>
+                <p>Brindar protección y soluciones legales estratégicas que permitan a nuestros clientes tomar mejores decisiones, afrontar sus desafíos y construir valor sostenible.</p>
+              </div>
+            </article>
+            <article class="vista" id="panel-vision" role="tabpanel" aria-labelledby="tab-vision" hidden>
+              <img src="img/stock/vision-contrato.webp" alt="Una pluma sobre un contrato listo para firmar" loading="lazy" decoding="async" />
+              <div class="vista__texto">
+                <span class="vista__num">02</span>
+                <h3>Visión</h3>
+                <p>Construir una firma jurídica referente por su especialización, innovación y capacidad de generar valor, desarrollando una nueva forma de ejercer y gestionar los servicios legales.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ Valores: los siete valores de la firma, sobre la biblioteca del video ═══ -->
+      <section class="seccion valores8">
+        <img class="valores8__fondo" src="video/cuadros/paso-1/040.webp" alt="" loading="lazy" decoding="async" />
+        <div class="contenedor">
+          <div class="cabecera cabecera--fila">
+            <div>
+              <span class="etiqueta etiqueta--clara" data-revelar>Nuestros valores</span>
+              <h2 class="titulo titulo--claro" data-revelar style="--retraso: 0.1s">Lo que guía <span class="resaltado">cada proyecto legal</span></h2>
+            </div>
+            <p class="parrafo parrafo--claro" data-revelar style="--retraso: 0.2s">Siete valores que sostienen la forma en que protegemos, acompañamos y generamos valor para nuestros clientes.</p>
+          </div>
+          <ol class="valores8__lista">
+            <li class="valor" data-revelar style="--retraso: 0.00s"><span class="valor__num" aria-hidden="true">01</span><span class="valor__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></span><h3>Integridad</h3><p>Actuamos con ética y transparencia.</p></li>
+            <li class="valor" data-revelar style="--retraso: 0.05s"><span class="valor__num" aria-hidden="true">02</span><span class="valor__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1-4.4-4.3 6.1-.9L12 3Z"/></svg></span><h3>Excelencia</h3><p>Buscamos rigor y calidad en cada proyecto legal.</p></li>
+            <li class="valor" data-revelar style="--retraso: 0.10s"><span class="valor__num" aria-hidden="true">03</span><span class="valor__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><circle cx="12" cy="12" r="1" fill="currentColor"/></svg></span><h3>Especialización</h3><p>El conocimiento experto es nuestra principal herramienta.</p></li>
+            <li class="valor" data-revelar style="--retraso: 0.15s"><span class="valor__num" aria-hidden="true">04</span><span class="valor__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 12l2.5 2.5a1.8 1.8 0 0 0 2.5 0L17 10.5"/><path d="M3 9l4-4 4 2 2-1 4 0 4 4-3 4"/><path d="M3 9l3 6 2 1"/></svg></span><h3>Compromiso</h3><p>Asumimos cada proyecto con responsabilidad.</p></li>
+            <li class="valor" data-revelar style="--retraso: 0.20s"><span class="valor__num" aria-hidden="true">05</span><span class="valor__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-3.5 10.9c.6.5 1 1.2 1 2.1h5c0-.9.4-1.6 1-2.1A6 6 0 0 0 12 3Z"/></svg></span><h3>Innovación</h3><p>Transformamos la manera de prestar servicios legales.</p></li>
+            <li class="valor" data-revelar style="--retraso: 0.25s"><span class="valor__num" aria-hidden="true">06</span><span class="valor__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="6" r="2.5"/><circle cx="5" cy="17" r="2.5"/><circle cx="19" cy="17" r="2.5"/><path d="M10.5 8 6.5 15M13.5 8l4 7M7.5 17h9"/></svg></span><h3>Colaboración</h3><p>Creemos en el poder de trabajar como una red de especialistas.</p></li>
+            <li class="valor valor--ancho" data-revelar style="--retraso: 0.30s"><span class="valor__num" aria-hidden="true">07</span><span class="valor__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20h18"/><path d="M6 16v-3M11 16V9M16 16V5"/><path d="m14 7 2-2 2 2"/></svg></span><h3>Orientación a resultados</h3><p>Nuestro trabajo debe generar valor concreto.</p></li>
+          </ol>
+          <blockquote class="valores8__lema" data-revelar>
+            <p>En Égida, proteger es nuestra <em>esencia</em>;<br />generar valor, nuestro <em>propósito</em>.</p>
+          </blockquote>
+        </div>
+      </section>
+
+      <!-- ═══ Personalidad: cuatro paneles que se expanden (al pasar el mouse o solos) ═══ -->
+      <section class="seccion seccion--suave">
+        <div class="contenedor">
+          <div class="cabecera cabecera--fila">
+            <div>
+              <span class="etiqueta" data-revelar>Personalidad</span>
+              <h2 class="titulo" data-revelar style="--retraso: 0.1s">Cuatro pilares que nos <span class="resaltado">definen</span></h2>
+            </div>
+            <p class="parrafo" data-revelar style="--retraso: 0.2s">
+              Así trabajamos cada caso: protegemos, actuamos con firmeza, planificamos la estrategia y acompañamos al
+              cliente de principio a fin.
+            </p>
+          </div>
+          <div class="acordeon" data-acordeon data-revelar>
+            <article class="hoja activa" tabindex="0">
+              <img src="img/stock/protector-justicia.webp" alt="" loading="lazy" decoding="async" />
+              <span class="hoja__num">01</span>
+              <span class="hoja__vertical">Protector</span>
+              <div class="hoja__texto">
+                <span class="hoja__icono"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M24 7 11 11.5v10c0 9 6 15.5 13 19 7-3.5 13-10 13-19v-10L24 7Z" /><path d="M24 12 15.5 15v7c0 6.2 4 10.8 8.5 13.4 4.5-2.6 8.5-7.2 8.5-13.4v-7L24 12Z" /></svg></span>
+                <h3>Protector</h3>
+                <p>Respaldo y defensa de los intereses del cliente, desde la primera consulta hasta el cierre del caso.</p>
+              </div>
+            </article>
+            <article class="hoja" tabindex="0">
+              <img src="img/stock/firme-mazo.webp" alt="" loading="lazy" decoding="async" />
+              <span class="hoja__num">02</span>
+              <span class="hoja__vertical">Firme</span>
+              <div class="hoja__texto">
+                <span class="hoja__icono"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M24 9v28M15 39h18M13 15h22" /><circle cx="24" cy="10" r="2.2" fill="currentColor" /><path d="m13 15-5.5 11h11L13 15ZM35 15l-5.5 11h11L35 15Z" fill="currentColor" fill-opacity="0.15" /><path d="M7.5 26a5.5 3 0 0 0 11 0M29.5 26a5.5 3 0 0 0 11 0" /></svg></span>
+                <h3>Firme</h3>
+                <p>Seguridad, determinación y autoridad profesional en cada etapa del proceso.</p>
+              </div>
+            </article>
+            <article class="hoja" tabindex="0">
+              <img src="img/stock/estrategica-ajedrez.webp" alt="" loading="lazy" decoding="async" />
+              <span class="hoja__num">03</span>
+              <span class="hoja__vertical">Estratégica</span>
+              <div class="hoja__texto">
+                <span class="hoja__icono"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><circle cx="24" cy="12" r="4.5" /><path d="M20.5 17h7l-1.5 4h-4l-1.5-4ZM21.5 21l-2 11h9l-2-11" /><path d="M17 32h14l1.5 4h-17L17 32ZM14 36h20v4H14z" /></svg></span>
+                <h3>Estratégica</h3>
+                <p>Analiza cada situación y actúa con planificación: cada caso recibe su propia estrategia.</p>
+              </div>
+            </article>
+            <article class="hoja" tabindex="0">
+              <img src="img/stock/confiable-apreton.webp" alt="" loading="lazy" decoding="async" />
+              <span class="hoja__num">04</span>
+              <span class="hoja__vertical">Confiable</span>
+              <div class="hoja__texto">
+                <span class="hoja__icono"><svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" stroke-linecap="round"><path d="M5 16h6l3 10H8L5 16ZM43 16h-6l-3 10h6l3-10Z" /><path d="M11 17c4-2 7-2 10 0l4 2M37 17c-3-1.5-6-1.5-9 0l-8 5c-1.5 1 0 3.5 2 2.6l5-2.6" /><path d="M14 25l7 7c1.2 1.2 3 1.2 4 0 1.2 1 3 .8 3.8-.4 1.3.8 3 .3 3.6-1 1.3.4 2.8-.6 2.6-2.2L34 25" /></svg></span>
+                <h3>Confiable</h3>
+                <p>Cercanía, seguridad y acompañamiento durante todo el proceso, con comunicación clara.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ Fundador: portada editorial (retrato grande en blanco y negro + la frase como titular) ═══ -->
+      <section class="fundador4" id="fundador" data-escena4>
+        <div class="fundador4__retrato" aria-hidden="true">
+          <img src="img/equipo/rafael-aguirre-2026.jpg" alt="" loading="lazy" />
+          <span class="fundador4__vertical">Fundador · Égida Jurídica</span>
+        </div>
+        <span class="fundador4__inicial" aria-hidden="true">R</span>
+
+        <div class="contenedor fundador4__grilla">
+          <div class="fundador4__texto">
+            <span class="etiqueta etiqueta--clara f4-paso" style="--i: 0">Nuestro fundador</span>
+
+            <blockquote class="fundador4__cita">
+              <span class="fundador4__comilla" aria-hidden="true">“</span>
+              <p data-palabras4>Defender a un cliente es asumir su causa como propia.</p>
+            </blockquote>
+
+            <div class="fundador4__firma f4-paso" style="--i: 6">
+              <span class="fundador4__linea"></span>
+              <div>
+                <h2>Rafael Martín Aguirre Gonzalo</h2>
+                <p>Fundador de Égida Jurídica</p>
+              </div>
+            </div>
+
+            <p class="fundador4__bio f4-paso" style="--i: 7">
+              Fundó Égida Jurídica con una convicción clara: la defensa legal debe ser cercana, transparente y
+              estratégica. Construyó una firma donde cada cliente es escuchado y cada caso se trabaja con rigor.
+            </p>
+
+            <dl class="fundador4__datos f4-paso" style="--i: 8">
+              <div><dt>Experiencia</dt><dd><b data-contar="20">+0</b> años de ejercicio</dd></div>
+              <div><dt>Especialidad</dt><dd>Derecho laboral</dd></div>
+              <div><dt>Especialidad</dt><dd>Derecho empresarial</dd></div>
+            </dl>
+
+            <a href="contacto.html" class="pildora pildora--cobre pildora--grande f4-paso" style="--i: 9">
+              Agenda tu consulta
+              <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9" /></svg>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <!-- ═══ Equipo de Égida (cinta en movimiento) + Abogados asociados (panel aparte) ═══ -->
+      <section class="seccion equipo4" id="equipo">
+        <div class="contenedor">
+          <div class="cabecera cabecera--fila">
+            <div>
+              <span class="etiqueta" data-revelar>Nuestro equipo</span>
+              <h2 class="titulo" data-revelar style="--retraso: 0.1s">Un equipo jurídico <span class="resaltado">a tu lado</span></h2>
+            </div>
+            <p class="parrafo" data-revelar style="--retraso: 0.2s">
+              El equipo de Égida Jurídica: profesionales unidos por la experiencia, el compromiso y la defensa de los
+              intereses de nuestros clientes. Pasa el cursor sobre cada uno para conocer su especialidad.
+            </p>
+          </div>
+        </div>
+        <div class="cinta" data-cinta aria-label="Equipo de Égida Jurídica">
+          <div class="cinta__pista" data-cinta-pista></div>
+        </div>
+
+        <!-- División elegante entre el equipo y los asociados -->
+        <div class="contenedor divisor" data-revelar aria-hidden="true">
+          <span class="divisor__linea"></span>
+          <span class="divisor__rombo"></span>
+          <span class="divisor__texto">Égida Jurídica · Red de asociados</span>
+          <span class="divisor__rombo"></span>
+          <span class="divisor__linea"></span>
+        </div>
+
+        <div class="contenedor">
+          <div class="asociados" data-revelar>
+            <div class="asociados__cabecera">
+              <div>
+                <span class="etiqueta etiqueta--clara">Abogados asociados</span>
+                <h3 class="asociados__titulo">Especialistas que <span class="resaltado">suman a cada caso</span></h3>
+              </div>
+              <p>Abogados asociados que colaboran con Égida Jurídica en materias especializadas, para darte una respuesta completa.</p>
+            </div>
+            <div class="asociados__grilla" data-asociados></div>
+          </div>
+        </div>
+
+        <div class="contenedor equipo4__pie" data-revelar>
+          <span class="equipo4__conteo"><b data-equipo-total>5</b> en el equipo de Égida · <b data-asociados-total>5</b> abogados asociados</span>
+          <a href="contacto.html" class="pildora pildora--cobre">
+            Habla con el equipo
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9" /></svg>
+          </a>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pie2">
+      <div class="pie2__fondo" aria-hidden="true"><img src="img/stock/servicio-otros.webp" alt="" loading="lazy" /></div>
+
+      <!-- Llamado final antes del pie -->
+      <div class="contenedor pie2__cta">
+        <div>
+          <span class="pie2__eyebrow">¿Tienes un caso?</span>
+          <p class="pie2__frase">Hablemos hoy y recibe una <em>orientación clara</em>.</p>
+        </div>
+        <div class="pie2__cta-botones">
+          <a href="contacto.html" class="pildora pildora--cobre pildora--grande">Agenda tu consulta <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9" /></svg></a>
+          <a href="https://wa.me/51964943865" class="pie2__wa" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="contenedor pie2__cuerpo">
+        <a href="index.html" class="pie2__logo" aria-label="Égida Jurídica — Inicio"><img src="img/logo-egida.png" alt="Égida Jurídica — Firma Legal" loading="lazy" /></a>
+
+        <nav class="pie2__nav" aria-label="Pie de página">
+          <a href="index.html">Inicio</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="servicios.html">Servicios</a>
+          <a href="planes.html">Planes</a>
+          <a href="diagnostico-360.html">Diagnóstico 360°</a>
+          <a href="proyectos.html">Proyectos</a>
+          <a href="comunidad.html">Comunidad</a>
+          <a href="contacto.html">Contáctanos</a>
+        </nav>
+
+        <div class="pie2__linea"></div>
+
+        <div class="pie2__social">
+          <a href="index.html#resenas" class="pie2__script">Reseñas</a>
+          <div class="pie2__redes">
+            <a href="https://www.facebook.com/profile.php?id=61577522193729" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8.1v3h2.5V21h2.9Z" /></svg></a>
+            <a href="https://www.instagram.com/egidajuridica" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5" /><circle cx="12" cy="12" r="4" /><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none" /></svg></a>
+            <a href="https://www.linkedin.com/company/egidajuridica" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.9 8.9H3.8V20h3.1V8.9ZM5.4 4a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6ZM20.2 13.7c0-3-1.6-5-4.3-5-1.5 0-2.5.8-2.9 1.6V8.9H10V20h3.1v-5.6c0-1.5.6-2.6 2-2.6 1.3 0 2 .9 2 2.6V20h3.1v-6.3Z" /></svg></a>
+            <a href="https://www.tiktok.com/@egida_juridica" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 3h-3.1v12.2a2.7 2.7 0 1 1-2.7-2.7c.3 0 .6 0 .8.1V9.4a5.9 5.9 0 1 0 5 5.8V9a7.4 7.4 0 0 0 4.1 1.3V7.2A4.2 4.2 0 0 1 16.6 3Z" /></svg></a>
+          </div>
+          <a href="contacto.html" class="pie2__script">Conecta</a>
+        </div>
+
+        <div class="pie2__linea"></div>
+
+        <div class="pie2__base">
+          <ul class="pie2__datos">
+            <li><small>Número de celular</small><a href="tel:+51955000125">+51 955 000 125</a></li>
+            <li><small>Correo electrónico</small><a href="mailto:mesadepartes.ej@gmail.com">mesadepartes.ej@gmail.com</a></li>
+            <li><small>Oficina</small><a href="contacto.html#ubicacion">Jirón Tacna 234, Torre Galena, piso 10 · Ver mapa</a></li>
+          </ul>
+          <div class="pie2__legal">
+            <a href="#">Términos y condiciones</a>
+            <a href="#">Política de privacidad</a>
+            <span>© <span id="anio">2026</span> Égida Jurídica — Firma Legal</span>
+          </div>
+        </div>
+
+        <p class="pie__creditos">Fotos de apoyo vía Wikimedia Commons:
+          <a href="https://commons.wikimedia.org/wiki/File:Close-up_of_Lady_Justice_statue_holding_scales,_symbolizing_justice_and_fairness.jpg">DP Singh Bhullar</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>),
+          <a href="https://commons.wikimedia.org/wiki/File:Chess_pieces_close_up.jpg">Aaaatu</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>),
+          <a href="https://commons.wikimedia.org/wiki/File:Business_man_and_woman_handshake_in_work_office.jpg">perzon seo</a> (<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>),
+          <a href="https://commons.wikimedia.org/wiki/File:Legal_Contract_%26_Signature_-_Warm_Tones.jpg">Blogtrepreneur</a> (<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>),
+          <a href="https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg">Joe Gratz</a> (CC0),
+          <a href="https://commons.wikimedia.org/wiki/File:Business_agreement_handshake_at_coffee_shop.jpg">rawpixel.com</a> (CC0),
+          <a href="https://commons.wikimedia.org/wiki/File:Construction_Worker_-_Flickr_-_Saad.Akhtar.jpg">Saad Akhtar</a> (<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>),
+          <a href="https://commons.wikimedia.org/wiki/File:Exterior_10_(7883044060).jpg">Chicago Architecture Today</a> (<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>),
+          <a href="https://commons.wikimedia.org/wiki/File:Litecon_AAC_House_Exterior.jpg">Amon-Litecon</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>),
+          <a href="https://commons.wikimedia.org/wiki/File:Law_Book_shelf_at_the_Ghalib_Chamber_Library.jpg">Ndawoje</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>).
+          Imágenes con color ajustado.</p>
+      </div>
+
+      <a href="#" class="pie2__arriba" aria-label="Volver arriba"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 15 6-6 6 6" /></svg></a>
+    </footer>
+
+    <a href="https://wa.me/51964943865" class="whatsapp" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.75-.72 2-1.41.25-.69.25-1.28.17-1.41-.07-.12-.27-.2-.57-.35ZM12.04 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.43 9.43 0 1 1 7.99 4.42Zm8.02-17.46A11.3 11.3 0 0 0 12.04.72 11.34 11.34 0 0 0 2.22 17.73L.6 23.6l6-1.57a11.3 11.3 0 0 0 5.43 1.38h.01a11.34 11.34 0 0 0 8.02-19.37Z" /></svg>
+    </a>
+
+    <script src="js/main.js" defer></script>
+  </body>
+</html>

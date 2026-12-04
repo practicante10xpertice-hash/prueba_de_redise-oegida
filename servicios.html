@@ -1,0 +1,714 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Servicios — Égida Jurídica</title>
+    <meta name="description" content="Derecho laboral, empresarial y civil, consultas virtuales y presenciales, líneas de servicio especializadas y áreas de práctica de Égida Jurídica." />
+    <meta name="theme-color" content="#f4f0ea" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,300..800&family=DM+Mono:wght@400;500&family=Oswald:wght@300;400;500;600&family=Source+Serif+4:ital,opsz,wght@0,8..60,300..700;1,8..60,300..700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/styles.css" />
+    <link rel="stylesheet" href="css/servicios-3d.css" />
+  </head>
+  <body>
+    <!-- Encabezado con menú en píldoras -->
+    <header class="header con-fondo" id="header">
+      <a href="index.html" class="header__logo" aria-label="Égida Jurídica — Inicio">
+        <img src="img/logo-egida.png" alt="Égida Jurídica — Firma Legal" />
+      </a>
+      <nav class="nav" aria-label="Navegación principal">
+        <a href="index.html">Inicio</a>
+        <a href="nosotros.html">Nosotros</a>
+        <a href="servicios.html" class="activo" aria-current="page">Servicios</a>
+        <a href="planes.html">Planes</a>
+        <a href="diagnostico-360.html">Diagnóstico 360°</a>
+        <a href="proyectos.html">Proyectos</a>
+        <a href="comunidad.html">Comunidad</a>
+      </nav>
+      <a href="contacto.html" class="pildora pildora--cobre header__cta">
+        Contáctanos
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9" /></svg>
+      </a>
+      <button class="hamburguesa" type="button" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu-movil">
+        <span></span><span></span>
+      </button>
+    </header>
+
+    <nav class="menu-movil" id="menu-movil" aria-label="Menú móvil">
+      <a href="index.html">Inicio</a>
+      <a href="nosotros.html">Nosotros</a>
+      <a href="servicios.html" class="activo" aria-current="page">Servicios</a>
+      <a href="planes.html">Planes</a>
+      <a href="diagnostico-360.html">Diagnóstico 360°</a>
+      <a href="proyectos.html">Proyectos</a>
+      <a href="comunidad.html">Comunidad</a>
+      <a href="contacto.html" class="pildora pildora--cobre">Agenda tu consulta</a>
+    </nav>
+
+    <div class="sv-viajero" data-sv-viajero aria-hidden="true"></div>
+    <main>
+      <!-- ═══ Servicios en 3 actos (inspirado en el prompt "Woofle"): cada servicio es un expediente 3D.
+     1) Carrusel en arco: el fondo toma el color del servicio. 2) El expediente elegido baja a una sección fija y
+     gira en cada paso (el reverso dice qué incluye). 3) Aterriza en su tarjeta. Datos: sv-datos (abajo). ═══ -->
+      <section class="sv-hero" id="servicios" data-sv aria-label="Elige un servicio">
+        <div class="sv-hero__revela" data-sv-revela aria-hidden="true"></div>
+        <div class="sv-hero__anillos" aria-hidden="true"></div>
+        <span class="sv-hero__contador" data-sv-num aria-hidden="true">01</span>
+        <div class="sv-hero__arco" data-sv-arco></div>
+        <div class="sv-hero__cabecera">
+          <nav class="migas migas--claras" aria-label="Estás aquí"><a href="index.html">Inicio</a><span aria-hidden="true">/</span><b>Servicios</b></nav>
+          <p class="sv-hero__ayuda">Arrastra, toca un expediente o usa la flecha</p>
+        </div>
+        <button class="sv-hero__sig" type="button" data-sv-sig aria-label="Siguiente servicio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+        <button class="sv-hero__auto" type="button" data-sv-auto aria-pressed="true"><span class="sv-hero__auto-aro" aria-hidden="true"><i></i><i></i></span>Automático</button>
+        <h1 class="sv-hero__titulo" data-sv-titulo aria-live="polite">Derecho laboral</h1>
+      </section>
+
+      <section class="sv-dentro" id="como-trabajamos" data-sv-dentro aria-label="Cómo trabajamos tu caso">
+        <div class="sv-dentro__pin sv-dentro__pin--atras">
+          <div class="sv-dentro__oscuro" data-sv-oscuro></div>
+          <div class="sv-marco"><span class="sv-dentro__num" data-sv-paso-num aria-hidden="true">01</span><div class="sv-dentro__caja" data-sv-caja></div></div>
+        </div>
+        <div class="sv-dentro__pin sv-dentro__pin--frente">
+          <div class="sv-marco" data-sv-frente>
+            <h2 class="sv-dentro__titulo" data-sv-paso-titulo>Te<br />escuchamos</h2>
+            <div class="sv-dentro__iconos"><button type="button" data-sv-paso="0" aria-label="Paso 1: te escuchamos" class="activo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 5h16v11H9l-5 4V5Z"/><path d="M8 9h8M8 12h5"/></svg></button><button type="button" data-sv-paso="1" aria-label="Paso 2: qué incluye"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3h7l5 5v13H7V3Z"/><path d="M14 3v5h5M10 13l2 2 4-4"/></svg></button><button type="button" data-sv-paso="2" aria-label="Paso 3: la estrategia"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="4"/><path d="m12 12 7-7M16 5h3v3"/></svg></button><button type="button" data-sv-paso="3" aria-label="Paso 4: tu servicio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6l-8-3Z"/><path d="m9 12 2 2 4-4"/></svg></button></div>
+            <p class="sv-dentro__nota" data-sv-paso-nota>Cuéntanos tu caso.<br />Sin tecnicismos.</p>
+          </div>
+        </div>
+        <div class="sv-tormenta" data-sv-tormenta aria-hidden="true"></div>
+      </section>
+
+      <section class="sv-tienda" id="elige">
+        <div class="contenedor">
+          <div class="sv-tienda__cabecera">
+            <h2 class="sv-tienda__titulo"><span><span>Elige tu</span></span><span><span>servicio</span></span></h2>
+            <p class="sv-tienda__nota">Seis áreas, un mismo equipo.<br />Elige la tuya y agenda<br />tu consulta hoy.</p>
+          </div>
+          <div class="sv-cartas">
+            <article class="sv-carta" style="--c: #b5643a" data-sv-carta="0">
+              <h3 class="sv-carta__nombre">Derecho laboral</h3>
+              <div class="sv-carta__exp" data-sv-slot><div class="exp exp--plano"><div class="exp__cara exp__cara--frente"><img src="img/stock/servicio-laboral.webp" alt="" loading="lazy" decoding="async" /><span class="exp__pestana">Égida · Expediente 01</span><span class="exp__area">Para trabajadores y empresas</span><b class="exp__nombre">Derecho laboral</b></div></div></div>
+              <a class="sv-carta__mas" href="contacto.html?area=Derecho%20laboral" aria-label="Agendar una consulta de Derecho laboral">Agendar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </article>
+            <article class="sv-carta" style="--c: #4e6177" data-sv-carta="1">
+              <h3 class="sv-carta__nombre">Derecho empresarial</h3>
+              <div class="sv-carta__exp" data-sv-slot><div class="exp exp--plano"><div class="exp__cara exp__cara--frente"><img src="img/stock/servicio-empresarial.webp" alt="" loading="lazy" decoding="async" /><span class="exp__pestana">Égida · Expediente 02</span><span class="exp__area">Para empresas y emprendedores</span><b class="exp__nombre">Derecho empresarial</b></div></div></div>
+              <a class="sv-carta__mas" href="contacto.html?area=Derecho%20empresarial" aria-label="Agendar una consulta de Derecho empresarial">Agendar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </article>
+            <article class="sv-carta" style="--c: #7a6248" data-sv-carta="2">
+              <h3 class="sv-carta__nombre">Derecho civil</h3>
+              <div class="sv-carta__exp" data-sv-slot><div class="exp exp--plano"><div class="exp__cara exp__cara--frente"><img src="img/stock/servicio-civil.webp" alt="" loading="lazy" decoding="async" /><span class="exp__pestana">Égida · Expediente 03</span><span class="exp__area">Para personas y familias</span><b class="exp__nombre">Derecho civil</b></div></div></div>
+              <a class="sv-carta__mas" href="contacto.html?area=Derecho%20civil" aria-label="Agendar una consulta de Derecho civil">Agendar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </article>
+            <article class="sv-carta" style="--c: #3f6b63" data-sv-carta="3">
+              <h3 class="sv-carta__nombre">Derecho tributario</h3>
+              <div class="sv-carta__exp" data-sv-slot><div class="exp exp--plano"><div class="exp__cara exp__cara--frente"><img src="https://images.unsplash.com/photo-1648201637025-1c77b9be3013?auto=format&fit=crop&w=900&q=72" alt="" loading="lazy" decoding="async" /><span class="exp__pestana">Égida · Expediente 04</span><span class="exp__area">Para empresas e independientes</span><b class="exp__nombre">Derecho tributario</b></div></div></div>
+              <a class="sv-carta__mas" href="contacto.html?area=Otros%20servicios" aria-label="Agendar una consulta de Derecho tributario">Agendar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </article>
+            <article class="sv-carta" style="--c: #6f4b5f" data-sv-carta="4">
+              <h3 class="sv-carta__nombre">Derecho administrativo</h3>
+              <div class="sv-carta__exp" data-sv-slot><div class="exp exp--plano"><div class="exp__cara exp__cara--frente"><img src="https://images.unsplash.com/photo-1603644448048-28a7e5122f0a?auto=format&fit=crop&w=900&q=72" alt="" loading="lazy" decoding="async" /><span class="exp__pestana">Égida · Expediente 05</span><span class="exp__area">Frente a entidades públicas</span><b class="exp__nombre">Derecho administrativo</b></div></div></div>
+              <a class="sv-carta__mas" href="contacto.html?area=Otros%20servicios" aria-label="Agendar una consulta de Derecho administrativo">Agendar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </article>
+            <article class="sv-carta" style="--c: #9a7330" data-sv-carta="5">
+              <h3 class="sv-carta__nombre">Seguridad y salud en el trabajo</h3>
+              <div class="sv-carta__exp" data-sv-slot><div class="exp exp--plano"><div class="exp__cara exp__cara--frente"><img src="https://images.unsplash.com/photo-1564483335100-3413b45dbd37?auto=format&fit=crop&w=900&q=72" alt="" loading="lazy" decoding="async" /><span class="exp__pestana">Égida · Expediente 06</span><span class="exp__area">Para empresas con personal</span><b class="exp__nombre">Seguridad y salud en el trabajo</b></div></div></div>
+              <a class="sv-carta__mas" href="contacto.html?area=Derecho%20laboral" aria-label="Agendar una consulta de Seguridad y salud en el trabajo">Agendar <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+            </article>
+          </div>
+        </div>
+      </section>
+      <script type="application/json" id="sv-datos">[{"nombre":"Derecho laboral","color":"#b5643a","foto":"img/stock/servicio-laboral.webp","para":"Para trabajadores y empresas","area":"Derecho laboral","incluye":["Despidos y reposición","Beneficios sociales","Contratos de trabajo","Procedimientos ante SUNAFIL","Defensa en juicio laboral"]},{"nombre":"Derecho empresarial","color":"#4e6177","foto":"img/stock/servicio-empresarial.webp","para":"Para empresas y emprendedores","area":"Derecho empresarial","incluye":["Constitución de empresas","Contratos comerciales","Gobierno corporativo","Fusiones y reorganizaciones","Propiedad intelectual"]},{"nombre":"Derecho civil","color":"#7a6248","foto":"img/stock/servicio-civil.webp","para":"Para personas y familias","area":"Derecho civil","incluye":["Contratos civiles","Propiedad y saneamiento","Responsabilidad civil","Obligaciones y cobranzas","Familia y sucesiones"]},{"nombre":"Derecho tributario","color":"#3f6b63","foto":"https://images.unsplash.com/photo-1648201637025-1c77b9be3013?auto=format&fit=crop&w=900&q=72","para":"Para empresas e independientes","area":"Otros servicios","incluye":["Asesoría tributaria","Planeamiento tributario","Fiscalizaciones de SUNAT","Reclamaciones y apelaciones","Tributación de independientes"]},{"nombre":"Derecho administrativo","color":"#6f4b5f","foto":"https://images.unsplash.com/photo-1603644448048-28a7e5122f0a?auto=format&fit=crop&w=900&q=72","para":"Frente a entidades públicas","area":"Otros servicios","incluye":["Multas y sanciones","Recursos administrativos","Procedimientos ante entidades","Fiscalizaciones e inspecciones","Actos administrativos"]},{"nombre":"Seguridad y salud en el trabajo","corto":"SST","color":"#9a7330","foto":"https://images.unsplash.com/photo-1564483335100-3413b45dbd37?auto=format&fit=crop&w=900&q=72","para":"Para empresas con personal","area":"Derecho laboral","incluye":["SST legal check-up","Implementación del sistema SST","Defensa ante accidentes de trabajo","Capacitación al personal","Preparación para inspecciones"]}]</script>
+
+      <!-- ═══ Servicios especializados: dos pestañas en la misma página ═══ -->
+      <section class="seccion soluciones" id="especializados">
+        <div class="contenedor">
+          <div class="cabecera cabecera--fila">
+            <div>
+              <span class="etiqueta" data-revelar>Para empresas y personas</span>
+              <h2 class="titulo" data-revelar style="--retraso: 0.1s">Servicios <span class="resaltado">especializados</span></h2>
+            </div>
+            <p class="parrafo" data-revelar style="--retraso: 0.2s">Soluciones a la medida de tus necesidades, en el momento que las necesitas. Elige cómo quieres verlas.</p>
+          </div>
+          <div class="sol-tabs" role="tablist" aria-label="Servicios especializados" data-tabs="serv" data-tabs-hash>
+            <button type="button" role="tab" id="t-lineas" aria-controls="lineas" aria-selected="true"><b>01</b> Líneas de servicio</button>
+            <button type="button" role="tab" id="t-practica" aria-controls="practica" aria-selected="false" tabindex="-1"><b>02</b> Áreas de práctica</button>
+          </div>
+
+          <!-- ─── 03 · Líneas de servicio (sub-pestañas por línea) ─── -->
+          <div class="sol-panel" id="lineas" role="tabpanel" aria-labelledby="t-lineas">
+            <div class="lineas">
+              <div class="lineas__menu" role="tablist" aria-label="Líneas de servicio" aria-orientation="vertical" data-tabs="lineas">
+                <button type="button" role="tab" id="tl-recurrente" aria-controls="l-recurrente" aria-selected="true"><span class="lm__n">01</span><span class="lm__t">Asesoría legal recurrente<small>4 servicios</small></span></button>
+                <button type="button" role="tab" id="tl-empresarial" aria-controls="l-empresarial" aria-selected="false" tabindex="-1"><span class="lm__n">02</span><span class="lm__t">Empresarial y corporativo<small>7 servicios</small></span></button>
+                <button type="button" role="tab" id="tl-tributario" aria-controls="l-tributario" aria-selected="false" tabindex="-1"><span class="lm__n">03</span><span class="lm__t">Tributario y fiscal<small>5 servicios</small></span></button>
+                <button type="button" role="tab" id="tl-sst" aria-controls="l-sst" aria-selected="false" tabindex="-1"><span class="lm__n">04</span><span class="lm__t">Seguridad y salud en el trabajo<small>3 servicios</small></span></button>
+                <button type="button" role="tab" id="tl-admin" aria-controls="l-admin" aria-selected="false" tabindex="-1"><span class="lm__n">05</span><span class="lm__t">Defensa administrativa<small>5 servicios</small></span></button>
+                <button type="button" role="tab" id="tl-comercial" aria-controls="l-comercial" aria-selected="false" tabindex="-1"><span class="lm__n">06</span><span class="lm__t">Gestión comercial y negocios<small>5 servicios</small></span></button>
+                <button type="button" role="tab" id="tl-personas" aria-controls="l-personas" aria-selected="false" tabindex="-1"><span class="lm__n">07</span><span class="lm__t">Personas naturales<small>4 servicios</small></span></button>
+              </div>
+
+              <div class="linea" id="l-recurrente" role="tabpanel" aria-labelledby="tl-recurrente">
+                <div class="linea__portada">
+                  <img src="img/stock/mision-reunion.webp" alt="" loading="lazy" decoding="async" />
+                  <div class="linea__cabeza">
+                    <span class="linea__num">Línea 01 <i>/ 07</i></span>
+                    <h4>Asesoría legal recurrente</h4>
+                    <p class="linea__lema">Tu aliado jurídico, siempre.</p>
+                  </div>
+                  <span class="linea__cuenta"><b>4</b> servicios</span>
+                </div>
+                <ul class="items items--linea">
+                  <li style="--i: 0"><span>01</span><div><b>Consultas jurídicas</b><p>Respuesta oportuna y especializada a tus consultas en derecho laboral, tributario, empresarial y más.</p></div></li>
+                  <li style="--i: 1"><span>02</span><div><b>Revisión de contratos</b><p>Análisis y mejora de contratos laborales, comerciales y empresariales para reducir riesgos y proteger tus intereses.</p></div></li>
+                  <li style="--i: 2"><span>03</span><div><b>Opiniones legales</b><p>Análisis técnico y estratégico para la toma de decisiones empresariales y personales.</p></div></li>
+                  <li style="--i: 3"><span>04</span><div><b>Seguimiento normativo</b><p>Alertas y actualización sobre cambios legales y regulatorios que impacten en tu negocio.</p></div></li>
+                </ul>
+                <div class="linea__pie">
+                  <p class="linea__cierre">Prevención hoy, tranquilidad siempre.</p>
+                  <a class="pildora pildora--cobre" href="contacto.html?area=Derecho%20empresarial">Agenda tu consulta <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9" /></svg></a>
+                </div>
+              </div>
+
+              <div class="linea" id="l-empresarial" role="tabpanel" aria-labelledby="tl-empresarial" hidden>
+                <div class="linea__portada">
+                  <img src="img/stock/servicio-empresarial.webp" alt="" loading="lazy" decoding="async" />
+                  <div class="linea__cabeza">
+                    <span class="linea__num">Línea 02 <i>/ 07</i></span>
+                    <h4>Derecho empresarial y corporativo</h4>
+                    <p class="linea__lema">Estructuras sólidas para grandes metas.</p>
+                  </div>
+                  <span class="linea__cuenta"><b>7</b> servicios</span>
+                </div>
+                <ul class="items items--linea">
+                  <li style="--i: 0"><span>01</span><div><b>Constitución y formalización de empresas</b><p>Te acompañamos en la constitución, la estructura societaria y el cumplimiento inicial para que tu negocio crezca con seguridad.</p></div></li>
+                  <li style="--i: 1"><span>02</span><div><b>Check-up legal empresarial 360°</b><p>Evaluamos tus riesgos en lo laboral, tributario, corporativo, contratos, SST, propiedad intelectual y más.</p></div></li>
+                  <li style="--i: 2"><span>03</span><div><b>Contratación empresarial segura</b><p>Elaboramos y revisamos contratos que protegen tus intereses y reducen riesgos en tus relaciones comerciales.</p></div></li>
+                  <li style="--i: 3"><span>04</span><div><b>Gobierno corporativo y cumplimiento</b><p>Buenas prácticas de gobierno corporativo, políticas internas y mecanismos de cumplimiento normativo.</p></div></li>
+                  <li style="--i: 4"><span>05</span><div><b>Propiedad intelectual y tecnológica</b><p>Protegemos tus marcas, patentes, derechos de autor y activos intangibles.</p></div></li>
+                  <li style="--i: 5"><span>06</span><div><b>Fusiones, adquisiciones y reestructuraciones</b><p>Te asesoramos en procesos de M&amp;A, reorganizaciones y expansión empresarial.</p></div></li>
+                  <li style="--i: 6"><span>07</span><div><b>Asesoría empresarial estratégica</b><p>Soluciones legales integrales para la toma de decisiones, la gestión de riesgos y el crecimiento sostenible.</p></div></li>
+                </ul>
+                <div class="linea__pie">
+                  <p class="linea__cierre">Tu aliado estratégico en derecho empresarial.</p>
+                  <a class="pildora pildora--cobre" href="contacto.html?area=Derecho%20empresarial">Agenda tu consulta <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9" /></svg></a>
+                </div>
+              </div>
+
+              <div class="linea" id="l-tributario" role="tabpanel" aria-labelledby="tl-tributario" hidden>
+                <div class="linea__portada">
+                  <img src="https://images.unsplash.com/photo-1648201637025-1c77b9be3013?auto=format&fit=crop&w=1400&q=70" alt="" loading="lazy" decoding="async" />
+                  <div class="linea__cabeza">
+                    <span class="linea__num">Línea 03 <i>/ 07</i></span>
+                    <h4>Derecho tributario y fiscal</h4>
+                    <p class="linea__lema">Tu obligación, nuestra especialidad. Cumple, optimiza, crece.</p>
+                  </div>
+                  <span class="linea__cuenta"><b>5</b> servicios</span>
+                </div>
+                <ul class="items items--linea">
+                  <li style="--i: 0"><span>01</span><div><b>Asesoría tributaria</b><p>Orientación estratégica para cumplir tus obligaciones fiscales y tomar mejores decisiones.</p></div></li>
+                  <li style="--i: 1"><span>02</span><div><b>Planeamiento tributario</b><p>Soluciones legales que optimizan tu carga tributaria y fortalecen tu rentabilidad.</p></div></li>
+                  <li style="--i: 2"><span>03</span><div><b>Declaraciones y regímenes tributarios</b><p>Elaboración y presentación de declaraciones mensuales, anuales y otras, en todos los regímenes.</p></div></li>
+                  <li style="--i: 3"><span>04</span><div><b>Fiscalizaciones y controversias</b><p>Te defendemos ante la SUNAT y te acompañamos en procedimientos de revisión, impugnación y reclamaciones.</p></div></li>
+                  <li style="--i: 4"><span>05</span><div><b>Capacitación y actualización tributaria</b><p>Información clara, práctica y oportuna sobre cambios normativos.</p></div></li>
+                </ul>
+                <div class="linea__pie">
+                  <p class="linea__cierre">Tu situación tributaria en manos expertas.</p>
+                  <a class="pildora pildora--cobre" href="contacto.html?area=Otros%20servicios">Agenda tu consulta <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9" /></svg></a>
+                </div>
+              </div>
+
+              <div class="linea" id="l-sst" role="tabpanel" aria-labelledby="tl-sst" hidden>
+                <div class="linea__portada">
+                  <img src="https://images.unsplash.com/photo-1564483335100-3413b45dbd37?auto=format&fit=crop&w=1400&q=70" alt="" loading="lazy" decoding="async" />
+                  <div class="linea__cabeza">
+                    <span class="linea__num">Línea 04 <i>/ 07</i></span>
+                    <h4>Seguridad y salud en el trabajo</h4>
+                    <p class="linea__lema">Cumplimiento · Prevención · Protección.</p>
+                  </div>
+                  <span class="linea__cuenta"><b>3</b> servicios</span>
+                </div>
+                <ul class="items items--linea">
+                  <li style="--i: 0"><span>01</span><div><b>SST legal check-up</b><p>Evaluamos el cumplimiento normativo de tu sistema de seguridad y salud en el trabajo, identificando brechas y riesgos legales.</p></div></li>
+                  <li style="--i: 1"><span>02</span><div><b>Implementación legal del sistema SST</b><p>Acompañamos la creación y el fortalecimiento del componente legal del sistema de gestión de SST, con enfoque preventivo.</p></div></li>
+                  <li style="--i: 2"><span>03</span><div><b>Defensa legal frente a accidentes de trabajo</b><p>Analizamos el caso, determinamos responsabilidades y diseñamos una estrategia para proteger los intereses de tu empresa.</p></div></li>
+                </ul>
+                <div class="linea__pie">
+                  <p class="linea__cierre">Tu equipo seguro, tu empresa más fuerte.</p>
+                  <a class="pildora pildora--cobre" href="contacto.html?area=Derecho%20laboral">Agenda tu consulta <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9" /></svg></a>
+                </div>
+              </div>
+
+              <div class="linea" id="l-admin" role="tabpanel" aria-labelledby="tl-admin" hidden>
+                <div class="linea__portada">
+                  <img src="https://images.unsplash.com/photo-1603644448048-28a7e5122f0a?auto=format&fit=crop&w=1400&q=70" alt="" loading="lazy" decoding="async" />
+                  <div class="linea__cabeza">
+                    <span class="linea__num">Línea 05 <i>/ 07</i></span>
+                    <h4>Defensa administrativa y fiscalización</h4>
+                    <p class="linea__lema">Cumplimiento · Protección · Resultados.</p>
+                  </div>
+                  <span class="linea__cuenta"><b>5</b> servicios</span>
+                </div>
+                <ul class="items items--linea">
+                  <li style="--i: 0"><span>01</span><div><b>Defensa frente a multas y sanciones</b><p>Analizamos la imputación, revisamos la normativa y diseñamos la defensa para reducir o evitar sanciones.</p></div></li>
+                  <li style="--i: 1"><span>02</span><div><b>Recursos administrativos</b><p>Preparamos y presentamos recursos de reconsideración, apelación y otros medios impugnatorios.</p></div></li>
+                  <li style="--i: 2"><span>03</span><div><b>Gestión de procedimientos administrativos</b><p>Gestionamos procedimientos ante entidades públicas, cumpliendo plazos y requisitos.</p></div></li>
+                  <li style="--i: 3"><span>04</span><div><b>Defensa en fiscalizaciones administrativas</b><p>Representamos tus intereses en procesos de fiscalización, inspección y supervisión.</p></div></li>
+                  <li style="--i: 4"><span>05</span><div><b>Gestión de actos administrativos</b><p>Analizamos, impugnamos y defendemos actos que afecten tus derechos e intereses.</p></div></li>
+                </ul>
+                <div class="linea__pie">
+                  <p class="linea__cierre">Tu aliado estratégico en materia administrativa.</p>
+                  <a class="pildora pildora--cobre" href="contacto.html?area=Otros%20servicios">Agenda tu consulta <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9" /></svg></a>
+                </div>
+              </div>
+
+              <div class="linea" id="l-comercial" role="tabpanel" aria-labelledby="tl-comercial" hidden>
+                <div class="linea__portada">
+                  <img src="img/stock/confiable-apreton.webp" alt="" loading="lazy" decoding="async" />
+                  <div class="linea__cabeza">
+                    <span class="linea__num">Línea 06 <i>/ 07</i></span>
+                    <h4>Gestión comercial y desarrollo de negocios</h4>
+                    <p class="linea__lema">Oportunidades, alianzas y crecimiento sostenible.</p>
+                  </div>
+                  <span class="linea__cuenta"><b>5</b> servicios</span>
+                </div>
+                <ul class="items items--linea">
+                  <li style="--i: 0"><span>01</span><div><b>Estrategia comercial</b><p>Identificamos oportunidades, desarrollamos alianzas y diseñamos estrategias para tu crecimiento.</p></div></li>
+                  <li style="--i: 1"><span>02</span><div><b>Desarrollo de negocios</b><p>Convertimos ideas en proyectos rentables, con enfoque en valor, sostenibilidad y resultados.</p></div></li>
+                  <li style="--i: 2"><span>03</span><div><b>Alianzas estratégicas</b><p>Conectamos tu empresa con aliados clave para ampliar tu red y generar nuevas oportunidades.</p></div></li>
+                  <li style="--i: 3"><span>04</span><div><b>Innovación y transformación</b><p>Impulsamos la innovación, optimizamos procesos y te preparamos para nuevos desafíos.</p></div></li>
+                  <li style="--i: 4"><span>05</span><div><b>Internacionalización</b><p>Te acompañamos en la expansión a nuevos mercados, con soluciones legales y de gestión integral.</p></div></li>
+                </ul>
+                <div class="linea__pie">
+                  <p class="linea__cierre">Tu crecimiento también es nuestro compromiso.</p>
+                  <a class="pildora pildora--cobre" href="contacto.html?area=Derecho%20empresarial">Agenda tu consulta <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9" /></svg></a>
+                </div>
+              </div>
+
+              <div class="linea" id="l-personas" role="tabpanel" aria-labelledby="tl-personas" hidden>
+                <div class="linea__portada">
+                  <img src="img/stock/servicio-laboral.webp" alt="" loading="lazy" decoding="async" />
+                  <div class="linea__cabeza">
+                    <span class="linea__num">Línea 07 <i>/ 07</i></span>
+                    <h4>Servicios legales para personas naturales</h4>
+                    <p class="linea__lema">Tus derechos también importan.</p>
+                  </div>
+                  <span class="linea__cuenta"><b>4</b> servicios</span>
+                </div>
+                <ul class="items items--linea">
+                  <li style="--i: 0"><span>01</span><div><b>Defensa laboral personal</b><p>Te asesoramos y defendemos en casos de despido, beneficios sociales, contratos, remuneraciones y otros derechos laborales.</p></div></li>
+                  <li style="--i: 1"><span>02</span><div><b>Recuperación de beneficios laborales</b><p>Analizamos lo que te corresponde y diseñamos la estrategia para recuperarlo: liquidaciones, horas extras, indemnizaciones y más.</p></div></li>
+                  <li style="--i: 2"><span>03</span><div><b>Defensa tributaria personal</b><p>Te acompañamos en fiscalizaciones, multas, deudas y regularización de obligaciones tributarias.</p></div></li>
+                  <li style="--i: 3"><span>04</span><div><b>Tributación para independientes</b><p>Asesoría en rentas, recibos por honorarios, declaraciones, retenciones y prevención de contingencias.</p></div></li>
+                </ul>
+                <div class="linea__pie">
+                  <p class="linea__cierre">Tu tranquilidad también es nuestro compromiso.</p>
+                  <a class="pildora pildora--cobre" href="contacto.html?area=Derecho%20laboral">Agenda tu consulta <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9" /></svg></a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- ─── 04 · Áreas de práctica (brochures 1 y 2): 14 áreas plegables ─── -->
+          <div class="sol-panel" id="practica" role="tabpanel" aria-labelledby="t-practica" hidden>
+            <div class="sol-panel__intro">
+              <div>
+                <span class="sol-panel__eyebrow">Derecho empresarial y de negocios</span>
+                <h3>Somos más que abogados: <span class="resaltado">socios de tu visión</span></h3>
+              </div>
+              <p>Acompañamos a empresas, inversionistas y emprendedores en cada decisión clave. Elige un área para ver todas las especialidades en las que te ayudamos.</p>
+            </div>
+
+            <div class="etapas-banda">
+              <p class="etapas-banda__tit">Te acompañamos en <em>cada etapa</em> de tu empresa</p>
+              <ol class="etapas" aria-label="Acompañamos a tu empresa en cada etapa">
+              <li style="--i: 0"><span class="etapa__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.5-7 10-7 10 7 10 7-3.5 7-10 7S2 12 2 12Z"/><circle cx="12" cy="12" r="3"/></svg></span><small>01</small><b>Prevenir</b><span>Identificamos riesgos y anticipamos contingencias.</span></li>
+              <li style="--i: 1"><span class="etapa__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/></svg></span><small>02</small><b>Proteger</b><span>Estructuras, políticas y estrategias que blindan tu empresa.</span></li>
+              <li style="--i: 2"><span class="etapa__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m13 3 8 8M10 6l8 8M11.5 4.5l7 7-3 3-7-7z"/><path d="m9 12-6 6 3 3 6-6M14 21h7"/></svg></span><small>03</small><b>Defender</b><span>Tus derechos en escenario judicial o administrativo.</span></li>
+              <li style="--i: 3"><span class="etapa__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg></span><small>04</small><b>Resolver</b><span>Controversias de forma eficiente y orientada a resultados.</span></li>
+              <li style="--i: 4"><span class="etapa__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.9-4M4 4v4h4M4 13a8 8 0 0 0 14.9 4M20 20v-4h-4"/></svg></span><small>05</small><b>Reestructurar</b><span>Procesos de cambio, reorganización y recuperación.</span></li>
+              <li style="--i: 5"><span class="etapa__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 20 10 8l4 6 2-3 5 9z"/><path d="M10 8V3l4 2-4 2"/></svg></span><small>06</small><b>Trascender</b><span>Continuidad y sostenibilidad de tu legado y patrimonio.</span></li>
+            </ol>
+            </div>
+
+            <div class="ax" data-ax>
+              <div class="ax-indice">
+                <p class="ax-indice__cab"><span>14 áreas de práctica</span><span>Especialidades</span></p>
+                <ol class="ax-lista" role="tablist" aria-label="Áreas de práctica">
+                <li><button class="ax-item activo" type="button" role="tab" id="ax-tab-0" aria-controls="ax-panel-0" aria-selected="true" tabindex="0"><span class="ax-item__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5l8-3 8 3v16"/><path d="M9 21v-4h6v4M8 8h1M15 8h1M8 12h1M15 12h1"/></svg></span><span class="ax-item__t">Derecho corporativo y societario</span><span class="ax-item__c">13</span></button></li>
+                <li><button class="ax-item" type="button" role="tab" id="ax-tab-1" aria-controls="ax-panel-1" aria-selected="false" tabindex="-1"><span class="ax-item__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3Z"/></svg></span><span class="ax-item__t">Emprendimiento, startups e innovación</span><span class="ax-item__c">13</span></button></li>
+                <li><button class="ax-item" type="button" role="tab" id="ax-tab-2" aria-controls="ax-panel-2" aria-selected="false" tabindex="-1"><span class="ax-item__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><span class="ax-item__t">Inversiones y M&amp;A</span><span class="ax-item__c">11</span></button></li>
+                <li><button class="ax-item" type="button" role="tab" id="ax-tab-3" aria-controls="ax-panel-3" aria-selected="false" tabindex="-1"><span class="ax-item__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span><span class="ax-item__t">Contratación y derecho comercial</span><span class="ax-item__c">10</span></button></li>
+                <li><button class="ax-item" type="button" role="tab" id="ax-tab-4" aria-controls="ax-panel-4" aria-selected="false" tabindex="-1"><span class="ax-item__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="9" cy="7" rx="6" ry="3"/><path d="M3 7v5c0 1.7 2.7 3 6 3s6-1.3 6-3V7"/><path d="M9 15v2c0 1.7 2.7 3 6 3s6-1.3 6-3v-5c0-1.7-2.7-3-6-3"/></svg></span><span class="ax-item__t">Financiamiento empresarial</span><span class="ax-item__c">9</span></button></li>
+                <li><button class="ax-item" type="button" role="tab" id="ax-tab-5" aria-controls="ax-panel-5" aria-selected="false" tabindex="-1"><span class="ax-item__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10M10 20v-5h4v5"/></svg></span><span class="ax-item__t">Inmobiliario, construcción e infraestructura</span><span class="ax-item__c">8</span></button></li>
+                <li><button class="ax-item" type="button" role="tab" id="ax-tab-6" aria-controls="ax-panel-6" aria-selected="false" tabindex="-1"><span class="ax-item__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m13 3 8 8M10 6l8 8M11.5 4.5l7 7-3 3-7-7z"/><path d="m9 12-6 6 3 3 6-6M14 21h7"/></svg></span><span class="ax-item__t">Litigios, arbitraje y controversias</span><span class="ax-item__c">10</span></button></li>
+                <li><button class="ax-item" type="button" role="tab" id="ax-tab-7" aria-controls="ax-panel-7" aria-selected="false" tabindex="-1"><span class="ax-item__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="m9 15 6-6M9.5 9.5h.01M14.5 14.5h.01"/></svg></span><span class="ax-item__t">Derecho tributario</span><span class="ax-item__c">10</span></button></li>
+                <li><button class="ax-item" type="button" role="tab" id="ax-tab-8" aria-controls="ax-panel-8" aria-selected="false" tabindex="-1"><span class="ax-item__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 18h16M6 18v-8M10 18v-8M14 18v-8M18 18v-8M3 10l9-6 9 6z"/></svg></span><span class="ax-item__t">Derecho administrativo y regulatorio</span><span class="ax-item__c">10</span></button></li>
+                <li><button class="ax-item" type="button" role="tab" id="ax-tab-9" aria-controls="ax-panel-9" aria-selected="false" tabindex="-1"><span class="ax-item__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14c2 .8 3 2.8 3 6"/></svg></span><span class="ax-item__t">Laboral y gestión empresarial de personas</span><span class="ax-item__c">9</span></button></li>
+                <li><button class="ax-item" type="button" role="tab" id="ax-tab-10" aria-controls="ax-panel-10" aria-selected="false" tabindex="-1"><span class="ax-item__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><span class="ax-item__t">Compliance, gobierno corporativo y riesgos</span><span class="ax-item__c">9</span></button></li>
+                <li><button class="ax-item" type="button" role="tab" id="ax-tab-11" aria-controls="ax-panel-11" aria-selected="false" tabindex="-1"><span class="ax-item__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="12" rx="2"/><path d="M8 21h8M12 17v4M10 9l-2 2 2 2M14 9l2 2-2 2"/></svg></span><span class="ax-item__t">Propiedad intelectual, datos y derecho digital</span><span class="ax-item__c">12</span></button></li>
+                <li><button class="ax-item" type="button" role="tab" id="ax-tab-12" aria-controls="ax-panel-12" aria-selected="false" tabindex="-1"><span class="ax-item__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.9-4M4 4v4h4M4 13a8 8 0 0 0 14.9 4M20 20v-4h-4"/></svg></span><span class="ax-item__t">Reestructuración, insolvencia y crisis</span><span class="ax-item__c">7</span></button></li>
+                <li><button class="ax-item" type="button" role="tab" id="ax-tab-13" aria-controls="ax-panel-13" aria-selected="false" tabindex="-1"><span class="ax-item__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-7"/><circle cx="12" cy="8" r="5"/><path d="M8 21h8"/></svg></span><span class="ax-item__t">Empresa familiar y patrimonio</span><span class="ax-item__c">7</span></button></li>
+                </ol>
+              </div>
+              <div class="ax-detalle">
+              <article class="ax-panel activo" role="tabpanel" id="ax-panel-0" aria-labelledby="ax-tab-0">
+                <span class="ax-panel__marca" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5l8-3 8 3v16"/><path d="M9 21v-4h6v4M8 8h1M15 8h1M8 12h1M15 12h1"/></svg></span>
+                <div class="ax-panel__cab"><span class="ax-panel__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 21V5l8-3 8 3v16"/><path d="M9 21v-4h6v4M8 8h1M15 8h1M8 12h1M15 12h1"/></svg></span><span class="ax-panel__n">Área <b>01</b> / 14</span></div>
+                <h4 class="ax-panel__titulo">Derecho corporativo y societario</h4>
+                <p class="ax-panel__cuenta"><b>13</b> especialidades en las que te acompañamos</p>
+                <ul class="ax-esp">
+                  <li style="--k: 0"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Constitución de empresas</li>
+                  <li style="--k: 1"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Estructuras societarias</li>
+                  <li style="--k: 2"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Gobierno corporativo</li>
+                  <li style="--k: 3"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Juntas de accionistas</li>
+                  <li style="--k: 4"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Directorios</li>
+                  <li style="--k: 5"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Pactos de accionistas</li>
+                  <li style="--k: 6"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Reorganizaciones societarias</li>
+                  <li style="--k: 7"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Fusiones</li>
+                  <li style="--k: 8"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Escisiones</li>
+                  <li style="--k: 9"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Transformaciones</li>
+                  <li style="--k: 10"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Empresas familiares</li>
+                  <li style="--k: 11"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Holdings</li>
+                  <li style="--k: 12"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Secretarías corporativas</li>
+                </ul>
+                <a class="ax-cta" href="contacto.html?interes=el%20%C3%A1rea%20%C2%ABDerecho%20corporativo%20y%20societario%C2%BB">Consultar sobre esta área <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </article>
+              <article class="ax-panel" role="tabpanel" id="ax-panel-1" aria-labelledby="ax-tab-1" hidden>
+                <span class="ax-panel__marca" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3Z"/></svg></span>
+                <div class="ax-panel__cab"><span class="ax-panel__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18h6M10 21h4"/><path d="M12 3a6 6 0 0 0-4 10.5c.7.7 1 1.5 1 2.5h6c0-1 .3-1.8 1-2.5A6 6 0 0 0 12 3Z"/></svg></span><span class="ax-panel__n">Área <b>02</b> / 14</span></div>
+                <h4 class="ax-panel__titulo">Emprendimiento, startups e innovación</h4>
+                <p class="ax-panel__cuenta"><b>13</b> especialidades en las que te acompañamos</p>
+                <ul class="ax-esp">
+                  <li style="--k: 0"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Constitución de startups</li>
+                  <li style="--k: 1"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Estructuración legal del emprendimiento</li>
+                  <li style="--k: 2"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Acuerdos entre fundadores</li>
+                  <li style="--k: 3"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Vesting</li>
+                  <li style="--k: 4"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Stock options</li>
+                  <li style="--k: 5"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Inversión ángel</li>
+                  <li style="--k: 6"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Venture capital</li>
+                  <li style="--k: 7"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Incubadoras y aceleradoras</li>
+                  <li style="--k: 8"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Levantamiento de capital</li>
+                  <li style="--k: 9"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Modelos de negocio digitales</li>
+                  <li style="--k: 10"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Tecnología</li>
+                  <li style="--k: 11"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Inteligencia artificial</li>
+                  <li style="--k: 12"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Innovación</li>
+                </ul>
+                <a class="ax-cta" href="contacto.html?interes=el%20%C3%A1rea%20%C2%ABEmprendimiento%2C%20startups%20e%20innovaci%C3%B3n%C2%BB">Consultar sobre esta área <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </article>
+              <article class="ax-panel" role="tabpanel" id="ax-panel-2" aria-labelledby="ax-tab-2" hidden>
+                <span class="ax-panel__marca" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span>
+                <div class="ax-panel__cab"><span class="ax-panel__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m3 17 6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><span class="ax-panel__n">Área <b>03</b> / 14</span></div>
+                <h4 class="ax-panel__titulo">Inversiones y M&amp;A</h4>
+                <p class="ax-panel__cuenta"><b>11</b> especialidades en las que te acompañamos</p>
+                <ul class="ax-esp">
+                  <li style="--k: 0"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Inversiones nacionales y extranjeras</li>
+                  <li style="--k: 1"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Compra y venta de empresas</li>
+                  <li style="--k: 2"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Fusiones y adquisiciones</li>
+                  <li style="--k: 3"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Due diligence</li>
+                  <li style="--k: 4"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Joint ventures</li>
+                  <li style="--k: 5"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Private equity</li>
+                  <li style="--k: 6"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Venture capital</li>
+                  <li style="--k: 7"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Fondos de inversión</li>
+                  <li style="--k: 8"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Vehículos de inversión</li>
+                  <li style="--k: 9"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Adquisición de activos</li>
+                  <li style="--k: 10"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Operaciones de inversión</li>
+                </ul>
+                <a class="ax-cta" href="contacto.html?interes=el%20%C3%A1rea%20%C2%ABInversiones%20y%20M%26A%C2%BB">Consultar sobre esta área <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </article>
+              <article class="ax-panel" role="tabpanel" id="ax-panel-3" aria-labelledby="ax-tab-3" hidden>
+                <span class="ax-panel__marca" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span>
+                <div class="ax-panel__cab"><span class="ax-panel__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h9l4 4v14H6z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg></span><span class="ax-panel__n">Área <b>04</b> / 14</span></div>
+                <h4 class="ax-panel__titulo">Contratación y derecho comercial</h4>
+                <p class="ax-panel__cuenta"><b>10</b> especialidades en las que te acompañamos</p>
+                <ul class="ax-esp">
+                  <li style="--k: 0"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Contratos comerciales</li>
+                  <li style="--k: 1"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Distribución</li>
+                  <li style="--k: 2"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Franquicias</li>
+                  <li style="--k: 3"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Suministro</li>
+                  <li style="--k: 4"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Prestación de servicios</li>
+                  <li style="--k: 5"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Agencia y representación</li>
+                  <li style="--k: 6"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Licencias</li>
+                  <li style="--k: 7"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Contratos tecnológicos</li>
+                  <li style="--k: 8"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Contratos internacionales</li>
+                  <li style="--k: 9"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Negociación contractual</li>
+                </ul>
+                <a class="ax-cta" href="contacto.html?interes=el%20%C3%A1rea%20%C2%ABContrataci%C3%B3n%20y%20derecho%20comercial%C2%BB">Consultar sobre esta área <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </article>
+              <article class="ax-panel" role="tabpanel" id="ax-panel-4" aria-labelledby="ax-tab-4" hidden>
+                <span class="ax-panel__marca" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="9" cy="7" rx="6" ry="3"/><path d="M3 7v5c0 1.7 2.7 3 6 3s6-1.3 6-3V7"/><path d="M9 15v2c0 1.7 2.7 3 6 3s6-1.3 6-3v-5c0-1.7-2.7-3-6-3"/></svg></span>
+                <div class="ax-panel__cab"><span class="ax-panel__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><ellipse cx="9" cy="7" rx="6" ry="3"/><path d="M3 7v5c0 1.7 2.7 3 6 3s6-1.3 6-3V7"/><path d="M9 15v2c0 1.7 2.7 3 6 3s6-1.3 6-3v-5c0-1.7-2.7-3-6-3"/></svg></span><span class="ax-panel__n">Área <b>05</b> / 14</span></div>
+                <h4 class="ax-panel__titulo">Financiamiento empresarial</h4>
+                <p class="ax-panel__cuenta"><b>9</b> especialidades en las que te acompañamos</p>
+                <ul class="ax-esp">
+                  <li style="--k: 0"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Financiamiento bancario</li>
+                  <li style="--k: 1"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Préstamos</li>
+                  <li style="--k: 2"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Garantías</li>
+                  <li style="--k: 3"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Leasing</li>
+                  <li style="--k: 4"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Factoring</li>
+                  <li style="--k: 5"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Financiamiento estructurado</li>
+                  <li style="--k: 6"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Financiamiento de proyectos</li>
+                  <li style="--k: 7"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Refinanciamiento</li>
+                  <li style="--k: 8"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Reestructuración de deuda</li>
+                </ul>
+                <a class="ax-cta" href="contacto.html?interes=el%20%C3%A1rea%20%C2%ABFinanciamiento%20empresarial%C2%BB">Consultar sobre esta área <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </article>
+              <article class="ax-panel" role="tabpanel" id="ax-panel-5" aria-labelledby="ax-tab-5" hidden>
+                <span class="ax-panel__marca" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10M10 20v-5h4v5"/></svg></span>
+                <div class="ax-panel__cab"><span class="ax-panel__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 11 12 4l9 7"/><path d="M5 10v10h14V10M10 20v-5h4v5"/></svg></span><span class="ax-panel__n">Área <b>06</b> / 14</span></div>
+                <h4 class="ax-panel__titulo">Inmobiliario, construcción e infraestructura</h4>
+                <p class="ax-panel__cuenta"><b>8</b> especialidades en las que te acompañamos</p>
+                <ul class="ax-esp">
+                  <li style="--k: 0"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Compra y venta de inmuebles</li>
+                  <li style="--k: 1"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Due diligence inmobiliario</li>
+                  <li style="--k: 2"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Desarrollo de proyectos</li>
+                  <li style="--k: 3"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Saneamiento</li>
+                  <li style="--k: 4"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Construcción</li>
+                  <li style="--k: 5"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Arrendamientos comerciales</li>
+                  <li style="--k: 6"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Inversiones inmobiliarias</li>
+                  <li style="--k: 7"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Infraestructura</li>
+                </ul>
+                <a class="ax-cta" href="contacto.html?interes=el%20%C3%A1rea%20%C2%ABInmobiliario%2C%20construcci%C3%B3n%20e%20infraestructura%C2%BB">Consultar sobre esta área <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </article>
+              <article class="ax-panel" role="tabpanel" id="ax-panel-6" aria-labelledby="ax-tab-6" hidden>
+                <span class="ax-panel__marca" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m13 3 8 8M10 6l8 8M11.5 4.5l7 7-3 3-7-7z"/><path d="m9 12-6 6 3 3 6-6M14 21h7"/></svg></span>
+                <div class="ax-panel__cab"><span class="ax-panel__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m13 3 8 8M10 6l8 8M11.5 4.5l7 7-3 3-7-7z"/><path d="m9 12-6 6 3 3 6-6M14 21h7"/></svg></span><span class="ax-panel__n">Área <b>07</b> / 14</span></div>
+                <h4 class="ax-panel__titulo">Litigios, arbitraje y controversias</h4>
+                <p class="ax-panel__cuenta"><b>10</b> especialidades en las que te acompañamos</p>
+                <ul class="ax-esp">
+                  <li style="--k: 0"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Litigios civiles</li>
+                  <li style="--k: 1"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Litigios comerciales</li>
+                  <li style="--k: 2"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Controversias societarias</li>
+                  <li style="--k: 3"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Conflictos entre accionistas</li>
+                  <li style="--k: 4"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Arbitraje</li>
+                  <li style="--k: 5"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Conciliación</li>
+                  <li style="--k: 6"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Recuperación de créditos</li>
+                  <li style="--k: 7"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Controversias contractuales</li>
+                  <li style="--k: 8"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Medidas cautelares</li>
+                  <li style="--k: 9"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Estrategia preventiva</li>
+                </ul>
+                <a class="ax-cta" href="contacto.html?interes=el%20%C3%A1rea%20%C2%ABLitigios%2C%20arbitraje%20y%20controversias%C2%BB">Consultar sobre esta área <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </article>
+              <article class="ax-panel" role="tabpanel" id="ax-panel-7" aria-labelledby="ax-tab-7" hidden>
+                <span class="ax-panel__marca" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="m9 15 6-6M9.5 9.5h.01M14.5 14.5h.01"/></svg></span>
+                <div class="ax-panel__cab"><span class="ax-panel__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 3h14v18l-3-2-2 2-2-2-2 2-2-2-3 2z"/><path d="m9 15 6-6M9.5 9.5h.01M14.5 14.5h.01"/></svg></span><span class="ax-panel__n">Área <b>08</b> / 14</span></div>
+                <h4 class="ax-panel__titulo">Derecho tributario</h4>
+                <p class="ax-panel__cuenta"><b>10</b> especialidades en las que te acompañamos</p>
+                <ul class="ax-esp">
+                  <li style="--k: 0"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Tributación empresarial</li>
+                  <li style="--k: 1"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Planeamiento tributario</li>
+                  <li style="--k: 2"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Fiscalizaciones</li>
+                  <li style="--k: 3"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Procedimientos ante SUNAT</li>
+                  <li style="--k: 4"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Reclamaciones</li>
+                  <li style="--k: 5"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Apelaciones</li>
+                  <li style="--k: 6"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Contingencias tributarias</li>
+                  <li style="--k: 7"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Tributación de inversiones</li>
+                  <li style="--k: 8"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Tributación internacional</li>
+                  <li style="--k: 9"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Precios de transferencia</li>
+                </ul>
+                <a class="ax-cta" href="contacto.html?interes=el%20%C3%A1rea%20%C2%ABDerecho%20tributario%C2%BB">Consultar sobre esta área <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </article>
+              <article class="ax-panel" role="tabpanel" id="ax-panel-8" aria-labelledby="ax-tab-8" hidden>
+                <span class="ax-panel__marca" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 18h16M6 18v-8M10 18v-8M14 18v-8M18 18v-8M3 10l9-6 9 6z"/></svg></span>
+                <div class="ax-panel__cab"><span class="ax-panel__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 21h18M4 18h16M6 18v-8M10 18v-8M14 18v-8M18 18v-8M3 10l9-6 9 6z"/></svg></span><span class="ax-panel__n">Área <b>09</b> / 14</span></div>
+                <h4 class="ax-panel__titulo">Derecho administrativo y regulatorio</h4>
+                <p class="ax-panel__cuenta"><b>10</b> especialidades en las que te acompañamos</p>
+                <ul class="ax-esp">
+                  <li style="--k: 0"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Procedimientos administrativos</li>
+                  <li style="--k: 1"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Fiscalizaciones</li>
+                  <li style="--k: 2"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Multas y sanciones</li>
+                  <li style="--k: 3"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Infracciones</li>
+                  <li style="--k: 4"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Impugnación de sanciones</li>
+                  <li style="--k: 5"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Licencias y autorizaciones</li>
+                  <li style="--k: 6"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Regulación sectorial</li>
+                  <li style="--k: 7"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Organismos reguladores</li>
+                  <li style="--k: 8"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Contratación con el Estado</li>
+                  <li style="--k: 9"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Barreras burocráticas</li>
+                </ul>
+                <a class="ax-cta" href="contacto.html?interes=el%20%C3%A1rea%20%C2%ABDerecho%20administrativo%20y%20regulatorio%C2%BB">Consultar sobre esta área <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </article>
+              <article class="ax-panel" role="tabpanel" id="ax-panel-9" aria-labelledby="ax-tab-9" hidden>
+                <span class="ax-panel__marca" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14c2 .8 3 2.8 3 6"/></svg></span>
+                <div class="ax-panel__cab"><span class="ax-panel__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="8" r="3.5"/><path d="M3 20c0-3.3 2.7-6 6-6s6 2.7 6 6"/><path d="M16 4.5a3.5 3.5 0 0 1 0 7M18 14c2 .8 3 2.8 3 6"/></svg></span><span class="ax-panel__n">Área <b>10</b> / 14</span></div>
+                <h4 class="ax-panel__titulo">Laboral y gestión empresarial de personas</h4>
+                <p class="ax-panel__cuenta"><b>9</b> especialidades en las que te acompañamos</p>
+                <ul class="ax-esp">
+                  <li style="--k: 0"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Contratación laboral</li>
+                  <li style="--k: 1"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Alta dirección</li>
+                  <li style="--k: 2"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Políticas laborales</li>
+                  <li style="--k: 3"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Tercerización</li>
+                  <li style="--k: 4"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Intermediación</li>
+                  <li style="--k: 5"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Procedimientos disciplinarios</li>
+                  <li style="--k: 6"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Terminación laboral</li>
+                  <li style="--k: 7"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Inspecciones</li>
+                  <li style="--k: 8"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Contingencias laborales</li>
+                </ul>
+                <a class="ax-cta" href="contacto.html?interes=el%20%C3%A1rea%20%C2%ABLaboral%20y%20gesti%C3%B3n%20empresarial%20de%20personas%C2%BB">Consultar sobre esta área <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </article>
+              <article class="ax-panel" role="tabpanel" id="ax-panel-10" aria-labelledby="ax-tab-10" hidden>
+                <span class="ax-panel__marca" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span>
+                <div class="ax-panel__cab"><span class="ax-panel__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4 6v6c0 4.5 3.4 8 8 9 4.6-1 8-4.5 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></span><span class="ax-panel__n">Área <b>11</b> / 14</span></div>
+                <h4 class="ax-panel__titulo">Compliance, gobierno corporativo y riesgos</h4>
+                <p class="ax-panel__cuenta"><b>9</b> especialidades en las que te acompañamos</p>
+                <ul class="ax-esp">
+                  <li style="--k: 0"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Compliance</li>
+                  <li style="--k: 1"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Anticorrupción</li>
+                  <li style="--k: 2"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Prevención de lavado de activos</li>
+                  <li style="--k: 3"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Ética empresarial</li>
+                  <li style="--k: 4"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Gobierno corporativo</li>
+                  <li style="--k: 5"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Gestión de riesgos legales</li>
+                  <li style="--k: 6"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Investigaciones internas</li>
+                  <li style="--k: 7"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Políticas corporativas</li>
+                  <li style="--k: 8"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Prevención de contingencias</li>
+                </ul>
+                <a class="ax-cta" href="contacto.html?interes=el%20%C3%A1rea%20%C2%ABCompliance%2C%20gobierno%20corporativo%20y%20riesgos%C2%BB">Consultar sobre esta área <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </article>
+              <article class="ax-panel" role="tabpanel" id="ax-panel-11" aria-labelledby="ax-tab-11" hidden>
+                <span class="ax-panel__marca" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="12" rx="2"/><path d="M8 21h8M12 17v4M10 9l-2 2 2 2M14 9l2 2-2 2"/></svg></span>
+                <div class="ax-panel__cab"><span class="ax-panel__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="4" y="5" width="16" height="12" rx="2"/><path d="M8 21h8M12 17v4M10 9l-2 2 2 2M14 9l2 2-2 2"/></svg></span><span class="ax-panel__n">Área <b>12</b> / 14</span></div>
+                <h4 class="ax-panel__titulo">Propiedad intelectual, datos y derecho digital</h4>
+                <p class="ax-panel__cuenta"><b>12</b> especialidades en las que te acompañamos</p>
+                <ul class="ax-esp">
+                  <li style="--k: 0"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Marcas</li>
+                  <li style="--k: 1"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Patentes</li>
+                  <li style="--k: 2"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Derechos de autor</li>
+                  <li style="--k: 3"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Software</li>
+                  <li style="--k: 4"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Licenciamiento</li>
+                  <li style="--k: 5"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Activos intangibles</li>
+                  <li style="--k: 6"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Protección de datos personales</li>
+                  <li style="--k: 7"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Comercio electrónico</li>
+                  <li style="--k: 8"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Términos y condiciones</li>
+                  <li style="--k: 9"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Privacidad</li>
+                  <li style="--k: 10"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Inteligencia artificial</li>
+                  <li style="--k: 11"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Tecnología</li>
+                </ul>
+                <a class="ax-cta" href="contacto.html?interes=el%20%C3%A1rea%20%C2%ABPropiedad%20intelectual%2C%20datos%20y%20derecho%20digital%C2%BB">Consultar sobre esta área <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </article>
+              <article class="ax-panel" role="tabpanel" id="ax-panel-12" aria-labelledby="ax-tab-12" hidden>
+                <span class="ax-panel__marca" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.9-4M4 4v4h4M4 13a8 8 0 0 0 14.9 4M20 20v-4h-4"/></svg></span>
+                <div class="ax-panel__cab"><span class="ax-panel__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 11a8 8 0 0 0-14.9-4M4 4v4h4M4 13a8 8 0 0 0 14.9 4M20 20v-4h-4"/></svg></span><span class="ax-panel__n">Área <b>13</b> / 14</span></div>
+                <h4 class="ax-panel__titulo">Reestructuración, insolvencia y crisis</h4>
+                <p class="ax-panel__cuenta"><b>7</b> especialidades en las que te acompañamos</p>
+                <ul class="ax-esp">
+                  <li style="--k: 0"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Reestructuración</li>
+                  <li style="--k: 1"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Insolvencia</li>
+                  <li style="--k: 2"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Procedimientos concursales</li>
+                  <li style="--k: 3"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Negociación con acreedores</li>
+                  <li style="--k: 4"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Reorganización financiera</li>
+                  <li style="--k: 5"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Liquidación</li>
+                  <li style="--k: 6"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Adquisición de activos de empresas en crisis</li>
+                </ul>
+                <a class="ax-cta" href="contacto.html?interes=el%20%C3%A1rea%20%C2%ABReestructuraci%C3%B3n%2C%20insolvencia%20y%20crisis%C2%BB">Consultar sobre esta área <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </article>
+              <article class="ax-panel" role="tabpanel" id="ax-panel-13" aria-labelledby="ax-tab-13" hidden>
+                <span class="ax-panel__marca" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-7"/><circle cx="12" cy="8" r="5"/><path d="M8 21h8"/></svg></span>
+                <div class="ax-panel__cab"><span class="ax-panel__ico"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21v-7"/><circle cx="12" cy="8" r="5"/><path d="M8 21h8"/></svg></span><span class="ax-panel__n">Área <b>14</b> / 14</span></div>
+                <h4 class="ax-panel__titulo">Empresa familiar y patrimonio</h4>
+                <p class="ax-panel__cuenta"><b>7</b> especialidades en las que te acompañamos</p>
+                <ul class="ax-esp">
+                  <li style="--k: 0"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Empresas familiares</li>
+                  <li style="--k: 1"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Protocolos familiares</li>
+                  <li style="--k: 2"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Sucesión empresarial</li>
+                  <li style="--k: 3"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Planificación patrimonial</li>
+                  <li style="--k: 4"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Holdings</li>
+                  <li style="--k: 5"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Protección patrimonial</li>
+                  <li style="--k: 6"><span><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m5 12.5 4.5 4.5L19 7.5"/></svg></span>Transferencia generacional</li>
+                </ul>
+                <a class="ax-cta" href="contacto.html?interes=el%20%C3%A1rea%20%C2%ABEmpresa%20familiar%20y%20patrimonio%C2%BB">Consultar sobre esta área <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+              </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="pie2">
+      <div class="pie2__fondo" aria-hidden="true"><img src="img/stock/servicio-otros.webp" alt="" loading="lazy" /></div>
+
+      <!-- Llamado final antes del pie -->
+      <div class="contenedor pie2__cta">
+        <div>
+          <span class="pie2__eyebrow">¿Tienes un caso?</span>
+          <p class="pie2__frase">Hablemos hoy y recibe una <em>orientación clara</em>.</p>
+        </div>
+        <div class="pie2__cta-botones">
+          <a href="contacto.html" class="pildora pildora--cobre pildora--grande">Agenda tu consulta <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M7 17 17 7M8 7h9v9" /></svg></a>
+          <a href="https://wa.me/51964943865" class="pie2__wa" target="_blank" rel="noopener">Escribir por WhatsApp</a>
+        </div>
+      </div>
+
+      <div class="contenedor pie2__cuerpo">
+        <a href="index.html" class="pie2__logo" aria-label="Égida Jurídica — Inicio"><img src="img/logo-egida.png" alt="Égida Jurídica — Firma Legal" loading="lazy" /></a>
+
+        <nav class="pie2__nav" aria-label="Pie de página">
+          <a href="index.html">Inicio</a>
+          <a href="nosotros.html">Nosotros</a>
+          <a href="servicios.html">Servicios</a>
+          <a href="planes.html">Planes</a>
+          <a href="diagnostico-360.html">Diagnóstico 360°</a>
+          <a href="proyectos.html">Proyectos</a>
+          <a href="comunidad.html">Comunidad</a>
+          <a href="contacto.html">Contáctanos</a>
+        </nav>
+
+        <div class="pie2__linea"></div>
+
+        <div class="pie2__social">
+          <a href="index.html#resenas" class="pie2__script">Reseñas</a>
+          <div class="pie2__redes">
+            <a href="https://www.facebook.com/profile.php?id=61577522193729" target="_blank" rel="noopener" aria-label="Facebook"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M13.5 21v-7.5h2.5l.4-3h-2.9V8.6c0-.9.3-1.5 1.5-1.5h1.5V4.4c-.3 0-1.2-.1-2.2-.1-2.2 0-3.7 1.3-3.7 3.8v2.4H8.1v3h2.5V21h2.9Z" /></svg></a>
+            <a href="https://www.instagram.com/egidajuridica" target="_blank" rel="noopener" aria-label="Instagram"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3.5" y="3.5" width="17" height="17" rx="4.5" /><circle cx="12" cy="12" r="4" /><circle cx="17.2" cy="6.8" r="1" fill="currentColor" stroke="none" /></svg></a>
+            <a href="https://www.linkedin.com/company/egidajuridica" target="_blank" rel="noopener" aria-label="LinkedIn"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M6.9 8.9H3.8V20h3.1V8.9ZM5.4 4a1.8 1.8 0 1 0 0 3.6 1.8 1.8 0 0 0 0-3.6ZM20.2 13.7c0-3-1.6-5-4.3-5-1.5 0-2.5.8-2.9 1.6V8.9H10V20h3.1v-5.6c0-1.5.6-2.6 2-2.6 1.3 0 2 .9 2 2.6V20h3.1v-6.3Z" /></svg></a>
+            <a href="https://www.tiktok.com/@egida_juridica" target="_blank" rel="noopener" aria-label="TikTok"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M16.6 3h-3.1v12.2a2.7 2.7 0 1 1-2.7-2.7c.3 0 .6 0 .8.1V9.4a5.9 5.9 0 1 0 5 5.8V9a7.4 7.4 0 0 0 4.1 1.3V7.2A4.2 4.2 0 0 1 16.6 3Z" /></svg></a>
+          </div>
+          <a href="contacto.html" class="pie2__script">Conecta</a>
+        </div>
+
+        <div class="pie2__linea"></div>
+
+        <div class="pie2__base">
+          <ul class="pie2__datos">
+            <li><small>Número de celular</small><a href="tel:+51955000125">+51 955 000 125</a></li>
+            <li><small>Correo electrónico</small><a href="mailto:mesadepartes.ej@gmail.com">mesadepartes.ej@gmail.com</a></li>
+            <li><small>Oficina</small><a href="contacto.html#ubicacion">Jirón Tacna 234, Torre Galena, piso 10 · Ver mapa</a></li>
+          </ul>
+          <div class="pie2__legal">
+            <a href="#">Términos y condiciones</a>
+            <a href="#">Política de privacidad</a>
+            <span>© <span id="anio">2026</span> Égida Jurídica — Firma Legal</span>
+          </div>
+        </div>
+
+        <p class="pie__creditos">Fotos de apoyo vía Wikimedia Commons:
+          <a href="https://commons.wikimedia.org/wiki/File:Close-up_of_Lady_Justice_statue_holding_scales,_symbolizing_justice_and_fairness.jpg">DP Singh Bhullar</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>),
+          <a href="https://commons.wikimedia.org/wiki/File:Chess_pieces_close_up.jpg">Aaaatu</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>),
+          <a href="https://commons.wikimedia.org/wiki/File:Business_man_and_woman_handshake_in_work_office.jpg">perzon seo</a> (<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>),
+          <a href="https://commons.wikimedia.org/wiki/File:Legal_Contract_%26_Signature_-_Warm_Tones.jpg">Blogtrepreneur</a> (<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>),
+          <a href="https://commons.wikimedia.org/wiki/File:Courtroom_One_Gavel_-_Flickr_-_Joe_Gratz.jpg">Joe Gratz</a> (CC0),
+          <a href="https://commons.wikimedia.org/wiki/File:Business_agreement_handshake_at_coffee_shop.jpg">rawpixel.com</a> (CC0),
+          <a href="https://commons.wikimedia.org/wiki/File:Construction_Worker_-_Flickr_-_Saad.Akhtar.jpg">Saad Akhtar</a> (<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>),
+          <a href="https://commons.wikimedia.org/wiki/File:Exterior_10_(7883044060).jpg">Chicago Architecture Today</a> (<a href="https://creativecommons.org/licenses/by/2.0">CC BY 2.0</a>),
+          <a href="https://commons.wikimedia.org/wiki/File:Litecon_AAC_House_Exterior.jpg">Amon-Litecon</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>),
+          <a href="https://commons.wikimedia.org/wiki/File:Law_Book_shelf_at_the_Ghalib_Chamber_Library.jpg">Ndawoje</a> (<a href="https://creativecommons.org/licenses/by-sa/4.0">CC BY-SA 4.0</a>).
+          Imágenes con color ajustado.</p>
+      </div>
+
+      <a href="#" class="pie2__arriba" aria-label="Volver arriba"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="m6 15 6-6 6 6" /></svg></a>
+    </footer>
+
+    <a href="https://wa.me/51964943865" class="whatsapp" target="_blank" rel="noopener" aria-label="Escríbenos por WhatsApp">
+      <svg viewBox="0 0 24 24" fill="currentColor"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.38-1.47-.88-.79-1.47-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.14.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.5h-.57c-.2 0-.52.07-.8.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.3 1.27.49 1.7.63.72.23 1.37.2 1.88.12.58-.09 1.75-.72 2-1.41.25-.69.25-1.28.17-1.41-.07-.12-.27-.2-.57-.35ZM12.04 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.43 9.43 0 1 1 7.99 4.42Zm8.02-17.46A11.3 11.3 0 0 0 12.04.72 11.34 11.34 0 0 0 2.22 17.73L.6 23.6l6-1.57a11.3 11.3 0 0 0 5.43 1.38h.01a11.34 11.34 0 0 0 8.02-19.37Z" /></svg>
+    </a>
+
+    <script src="js/main.js" defer></script>
+    <script src="js/servicios-3d.js" defer></script>
+    <script src="js/areas-explorador.js" defer></script>
+  </body>
+</html>
